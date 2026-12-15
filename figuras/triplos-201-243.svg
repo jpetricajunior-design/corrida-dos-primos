@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550" y="42" font-size="27" font-weight="bold" text-anchor="middle" fill="#111">Triplos 201–243 — o deserto acabou em cacho</text>
+<text x="550" y="70" font-size="16" text-anchor="middle" fill="#444">Todos T1 = T3 = T9, com o T7 na frente · Corrida dos Primos, Joel Petrica Junior</text>
+<text x="110" y="101" font-size="19" font-weight="bold" fill="#111">Onde os cachos caíram</text>
+<line x1="110" y1="345.0" x2="1040" y2="345.0" stroke="#e5e7eb"/>
+<text x="100" y="349.0" font-size="13" text-anchor="end" fill="#444">0k</text>
+<line x1="110" y1="305.0" x2="1040" y2="305.0" stroke="#e5e7eb"/>
+<text x="100" y="309.0" font-size="13" text-anchor="end" fill="#444">20k</text>
+<line x1="110" y1="265.0" x2="1040" y2="265.0" stroke="#e5e7eb"/>
+<text x="100" y="269.0" font-size="13" text-anchor="end" fill="#444">40k</text>
+<line x1="110" y1="225.0" x2="1040" y2="225.0" stroke="#e5e7eb"/>
+<text x="100" y="229.0" font-size="13" text-anchor="end" fill="#444">60k</text>
+<line x1="110" y1="185.0" x2="1040" y2="185.0" stroke="#e5e7eb"/>
+<text x="100" y="189.0" font-size="13" text-anchor="end" fill="#444">80k</text>
+<line x1="110" y1="145.0" x2="1040" y2="145.0" stroke="#e5e7eb"/>
+<text x="100" y="149.0" font-size="13" text-anchor="end" fill="#444">100k</text>
+<line x1="110" y1="105.0" x2="1040" y2="105.0" stroke="#e5e7eb"/>
+<text x="100" y="109.0" font-size="13" text-anchor="end" fill="#444">120k</text>
+<line x1="194.5" y1="115" x2="194.5" y2="345" stroke="#f3f4f6"/>
+<text x="194.5" y="367" font-size="13" text-anchor="middle" fill="#444">280</text>
+<line x1="405.9" y1="115" x2="405.9" y2="345" stroke="#f3f4f6"/>
+<text x="405.9" y="367" font-size="13" text-anchor="middle" fill="#444">285</text>
+<line x1="617.3" y1="115" x2="617.3" y2="345" stroke="#f3f4f6"/>
+<text x="617.3" y="367" font-size="13" text-anchor="middle" fill="#444">290</text>
+<line x1="828.6" y1="115" x2="828.6" y2="345" stroke="#f3f4f6"/>
+<text x="828.6" y="367" font-size="13" text-anchor="middle" fill="#444">295</text>
+<line x1="1040.0" y1="115" x2="1040.0" y2="345" stroke="#f3f4f6"/>
+<text x="1040.0" y="367" font-size="13" text-anchor="middle" fill="#444">300</text>
+<line x1="110" y1="345.0" x2="1040" y2="345.0" stroke="#dc2626" stroke-dasharray="7 5" stroke-width="2"/>
+<text x="1040" y="338.0" font-size="13" text-anchor="end" fill="#dc2626">quádruplo (distância 0)</text>
+<rect x="110" y="115" width="930" height="230" fill="none" stroke="#9ca3af"/>
+<text x="575.0" y="393" font-size="15" text-anchor="middle" fill="#111">Ordinal (bilhões de primos)</text>
+<text x="28" y="230.0" font-size="15" text-anchor="middle" fill="#111" transform="rotate(-90 28 230.0)">Distância do T7</text>
+<circle cx="134.9" cy="144.7" r="7" fill="#f97316"><title>Triplo 201: ordinal 278,589,947,654, distância 100,136</title></circle>
+<circle cx="134.9" cy="144.7" r="5" fill="#2563eb"><title>Triplo 202: ordinal 278,589,947,657, distância 100,135</title></circle>
+<circle cx="134.9" cy="144.6" r="5" fill="#2563eb"><title>Triplo 203: ordinal 278,589,982,250, distância 100,176</title></circle>
+<circle cx="134.9" cy="144.7" r="5" fill="#2563eb"><title>Triplo 204: ordinal 278,589,983,024, distância 100,166</title></circle>
+<circle cx="134.9" cy="144.7" r="5" fill="#2563eb"><title>Triplo 205: ordinal 278,589,983,035, distância 100,165</title></circle>
+<circle cx="135.5" cy="144.4" r="5" fill="#2563eb"><title>Triplo 206: ordinal 278,602,747,991, distância 100,321</title></circle>
+<circle cx="135.5" cy="144.4" r="5" fill="#2563eb"><title>Triplo 207: ordinal 278,602,748,034, distância 100,320</title></circle>
+<circle cx="135.5" cy="144.4" r="5" fill="#2563eb"><title>Triplo 208: ordinal 278,602,748,037, distância 100,319</title></circle>
+<circle cx="135.5" cy="144.4" r="5" fill="#2563eb"><title>Triplo 209: ordinal 278,602,748,043, distância 100,321</title></circle>
+<circle cx="135.5" cy="144.4" r="5" fill="#2563eb"><title>Triplo 210: ordinal 278,602,748,046, distância 100,320</title></circle>
+<circle cx="135.5" cy="144.4" r="5" fill="#2563eb"><title>Triplo 211: ordinal 278,602,748,047, distância 100,321</title></circle>
+<circle cx="135.5" cy="144.4" r="5" fill="#2563eb"><title>Triplo 212: ordinal 278,602,748,066, distância 100,320</title></circle>
+<circle cx="135.5" cy="144.4" r="5" fill="#2563eb"><title>Triplo 213: ordinal 278,602,748,069, distância 100,319</title></circle>
+<circle cx="135.5" cy="144.4" r="5" fill="#2563eb"><title>Triplo 214: ordinal 278,602,748,287, distância 100,313</title></circle>
+<circle cx="288.2" cy="170.6" r="5" fill="#2563eb"><title>Triplo 215: ordinal 282,216,303,185, distância 87,215</title></circle>
+<circle cx="515.1" cy="223.7" r="5" fill="#2563eb"><title>Triplo 216: ordinal 287,583,775,150, distância 60,672</title></circle>
+<circle cx="515.1" cy="223.7" r="5" fill="#2563eb"><title>Triplo 217: ordinal 287,583,775,154, distância 60,672</title></circle>
+<circle cx="515.1" cy="224.1" r="5" fill="#2563eb"><title>Triplo 218: ordinal 287,583,828,678, distância 60,444</title></circle>
+<circle cx="515.1" cy="224.1" r="5" fill="#2563eb"><title>Triplo 219: ordinal 287,583,828,711, distância 60,445</title></circle>
+<circle cx="515.1" cy="224.1" r="5" fill="#2563eb"><title>Triplo 220: ordinal 287,583,828,712, distância 60,446</title></circle>
+<circle cx="515.1" cy="224.1" r="5" fill="#2563eb"><title>Triplo 221: ordinal 287,583,828,737, distância 60,443</title></circle>
+<circle cx="515.1" cy="224.1" r="5" fill="#2563eb"><title>Triplo 222: ordinal 287,583,858,414, distância 60,428</title></circle>
+<circle cx="515.1" cy="224.1" r="5" fill="#2563eb"><title>Triplo 223: ordinal 287,583,858,444, distância 60,426</title></circle>
+<circle cx="515.1" cy="224.2" r="5" fill="#2563eb"><title>Triplo 224: ordinal 287,583,858,462, distância 60,424</title></circle>
+<circle cx="515.1" cy="224.2" r="5" fill="#2563eb"><title>Triplo 225: ordinal 287,583,858,509, distância 60,423</title></circle>
+<circle cx="515.1" cy="224.2" r="7" fill="#dc2626"><title>Triplo 226: ordinal 287,583,859,088, distância 60,410</title></circle>
+<circle cx="540.9" cy="208.4" r="5" fill="#2563eb"><title>Triplo 227: ordinal 288,192,473,097, distância 68,307</title></circle>
+<circle cx="541.0" cy="207.3" r="5" fill="#2563eb"><title>Triplo 228: ordinal 288,194,750,675, distância 68,869</title></circle>
+<circle cx="541.0" cy="207.3" r="5" fill="#2563eb"><title>Triplo 229: ordinal 288,194,753,872, distância 68,866</title></circle>
+<circle cx="541.0" cy="207.3" r="5" fill="#2563eb"><title>Triplo 230: ordinal 288,194,753,918, distância 68,864</title></circle>
+<circle cx="541.0" cy="207.3" r="5" fill="#2563eb"><title>Triplo 231: ordinal 288,194,753,919, distância 68,865</title></circle>
+<circle cx="541.0" cy="209.0" r="5" fill="#2563eb"><title>Triplo 232: ordinal 288,196,693,996, distância 67,994</title></circle>
+<circle cx="541.0" cy="209.0" r="5" fill="#2563eb"><title>Triplo 233: ordinal 288,196,693,997, distância 67,995</title></circle>
+<circle cx="541.0" cy="209.0" r="5" fill="#2563eb"><title>Triplo 234: ordinal 288,196,694,100, distância 67,994</title></circle>
+<circle cx="541.0" cy="209.0" r="5" fill="#2563eb"><title>Triplo 235: ordinal 288,196,745,621, distância 68,015</title></circle>
+<circle cx="541.0" cy="209.0" r="5" fill="#2563eb"><title>Triplo 236: ordinal 288,196,745,622, distância 68,016</title></circle>
+<circle cx="541.0" cy="209.0" r="5" fill="#2563eb"><title>Triplo 237: ordinal 288,196,745,670, distância 68,016</title></circle>
+<circle cx="541.0" cy="209.0" r="5" fill="#2563eb"><title>Triplo 238: ordinal 288,196,745,676, distância 68,014</title></circle>
+<circle cx="541.0" cy="209.0" r="5" fill="#2563eb"><title>Triplo 239: ordinal 288,196,745,677, distância 68,015</title></circle>
+<circle cx="541.0" cy="209.0" r="5" fill="#2563eb"><title>Triplo 240: ordinal 288,196,745,678, distância 68,016</title></circle>
+<circle cx="541.0" cy="209.0" r="5" fill="#2563eb"><title>Triplo 241: ordinal 288,196,745,684, distância 68,014</title></circle>
+<circle cx="541.0" cy="209.0" r="5" fill="#2563eb"><title>Triplo 242: ordinal 288,196,745,700, distância 68,010</title></circle>
+<circle cx="541.0" cy="209.0" r="7" fill="#16a34a"><title>Triplo 243: ordinal 288,196,745,701, distância 68,011</title></circle>
+<text x="118" y="137" font-size="14" fill="#f97316" font-weight="bold">201 · 100.136</text>
+<text x="1032" y="137" font-size="14" text-anchor="end" fill="#666">vazio 288,2–300 bilhões</text>
+<text x="110" y="441" font-size="19" font-weight="bold" fill="#111">Zoom por triplo: 201–214 · 215 isolado · 216–226 · 227–243</text>
+<line x1="110" y1="645.0" x2="1040" y2="645.0" stroke="#e5e7eb"/>
+<text x="100" y="649.0" font-size="13" text-anchor="end" fill="#444">0k</text>
+<line x1="110" y1="612.0" x2="1040" y2="612.0" stroke="#e5e7eb"/>
+<text x="100" y="616.0" font-size="13" text-anchor="end" fill="#444">20k</text>
+<line x1="110" y1="578.9" x2="1040" y2="578.9" stroke="#e5e7eb"/>
+<text x="100" y="582.9" font-size="13" text-anchor="end" fill="#444">40k</text>
+<line x1="110" y1="545.9" x2="1040" y2="545.9" stroke="#e5e7eb"/>
+<text x="100" y="549.9" font-size="13" text-anchor="end" fill="#444">60k</text>
+<line x1="110" y1="512.8" x2="1040" y2="512.8" stroke="#e5e7eb"/>
+<text x="100" y="516.8" font-size="13" text-anchor="end" fill="#444">80k</text>
+<line x1="110" y1="479.8" x2="1040" y2="479.8" stroke="#e5e7eb"/>
+<text x="100" y="483.8" font-size="13" text-anchor="end" fill="#444">100k</text>
+<line x1="110" y1="446.7" x2="1040" y2="446.7" stroke="#e5e7eb"/>
+<text x="100" y="450.7" font-size="13" text-anchor="end" fill="#444">120k</text>
+<line x1="131.1" y1="455" x2="131.1" y2="645" stroke="#f3f4f6"/>
+<text x="131.1" y="667" font-size="13" text-anchor="middle" fill="#444">201</text>
+<line x1="321.4" y1="455" x2="321.4" y2="645" stroke="#f3f4f6"/>
+<text x="321.4" y="667" font-size="13" text-anchor="middle" fill="#444">210</text>
+<line x1="427.0" y1="455" x2="427.0" y2="645" stroke="#f3f4f6"/>
+<text x="427.0" y="667" font-size="13" text-anchor="middle" fill="#444">215</text>
+<line x1="532.7" y1="455" x2="532.7" y2="645" stroke="#f3f4f6"/>
+<text x="532.7" y="667" font-size="13" text-anchor="middle" fill="#444">220</text>
+<line x1="659.5" y1="455" x2="659.5" y2="645" stroke="#f3f4f6"/>
+<text x="659.5" y="667" font-size="13" text-anchor="middle" fill="#444">226</text>
+<line x1="744.1" y1="455" x2="744.1" y2="645" stroke="#f3f4f6"/>
+<text x="744.1" y="667" font-size="13" text-anchor="middle" fill="#444">230</text>
+<line x1="955.5" y1="455" x2="955.5" y2="645" stroke="#f3f4f6"/>
+<text x="955.5" y="667" font-size="13" text-anchor="middle" fill="#444">240</text>
+<line x1="1018.9" y1="455" x2="1018.9" y2="645" stroke="#f3f4f6"/>
+<text x="1018.9" y="667" font-size="13" text-anchor="middle" fill="#444">243</text>
+<line x1="110" y1="645.0" x2="1040" y2="645.0" stroke="#dc2626" stroke-dasharray="7 5" stroke-width="2"/>
+<text x="1040" y="638.0" font-size="13" text-anchor="end" fill="#dc2626">quádruplo (distância 0)</text>
+<rect x="110" y="455" width="930" height="190" fill="none" stroke="#9ca3af"/>
+<text x="575.0" y="693" font-size="15" text-anchor="middle" fill="#111">Número do triplo</text>
+<text x="28" y="550.0" font-size="15" text-anchor="middle" fill="#111" transform="rotate(-90 28 550.0)">Distância do T7</text>
+<rect x="131.1" y="455" width="274.8" height="190" fill="#fff7ed"/>
+<rect x="448.2" y="455" width="211.4" height="190" fill="#fef2f2"/>
+<rect x="680.7" y="455" width="338.2" height="190" fill="#f0fdf4"/>
+<circle cx="131.1" cy="479.6" r="7" fill="#f97316"><title>Triplo 201: distância 100,136</title></circle>
+<circle cx="152.3" cy="479.6" r="5" fill="#2563eb"><title>Triplo 202: distância 100,135</title></circle>
+<circle cx="173.4" cy="479.5" r="5" fill="#2563eb"><title>Triplo 203: distância 100,176</title></circle>
+<circle cx="194.5" cy="479.5" r="5" fill="#2563eb"><title>Triplo 204: distância 100,166</title></circle>
+<circle cx="215.7" cy="479.5" r="5" fill="#2563eb"><title>Triplo 205: distância 100,165</title></circle>
+<circle cx="236.8" cy="479.3" r="5" fill="#2563eb"><title>Triplo 206: distância 100,321</title></circle>
+<circle cx="258.0" cy="479.3" r="5" fill="#2563eb"><title>Triplo 207: distância 100,320</title></circle>
+<circle cx="279.1" cy="479.3" r="5" fill="#2563eb"><title>Triplo 208: distância 100,319</title></circle>
+<circle cx="300.2" cy="479.3" r="5" fill="#2563eb"><title>Triplo 209: distância 100,321</title></circle>
+<circle cx="321.4" cy="479.3" r="5" fill="#2563eb"><title>Triplo 210: distância 100,320</title></circle>
+<circle cx="342.5" cy="479.3" r="5" fill="#2563eb"><title>Triplo 211: distância 100,321</title></circle>
+<circle cx="363.6" cy="479.3" r="5" fill="#2563eb"><title>Triplo 212: distância 100,320</title></circle>
+<circle cx="384.8" cy="479.3" r="5" fill="#2563eb"><title>Triplo 213: distância 100,319</title></circle>
+<circle cx="405.9" cy="479.3" r="5" fill="#2563eb"><title>Triplo 214: distância 100,313</title></circle>
+<circle cx="427.0" cy="500.9" r="5" fill="#2563eb"><title>Triplo 215: distância 87,215</title></circle>
+<circle cx="448.2" cy="544.8" r="5" fill="#2563eb"><title>Triplo 216: distância 60,672</title></circle>
+<circle cx="469.3" cy="544.8" r="5" fill="#2563eb"><title>Triplo 217: distância 60,672</title></circle>
+<circle cx="490.5" cy="545.1" r="5" fill="#2563eb"><title>Triplo 218: distância 60,444</title></circle>
+<circle cx="511.6" cy="545.1" r="5" fill="#2563eb"><title>Triplo 219: distância 60,445</title></circle>
+<circle cx="532.7" cy="545.1" r="5" fill="#2563eb"><title>Triplo 220: distância 60,446</title></circle>
+<circle cx="553.9" cy="545.1" r="5" fill="#2563eb"><title>Triplo 221: distância 60,443</title></circle>
+<circle cx="575.0" cy="545.2" r="5" fill="#2563eb"><title>Triplo 222: distância 60,428</title></circle>
+<circle cx="596.1" cy="545.2" r="5" fill="#2563eb"><title>Triplo 223: distância 60,426</title></circle>
+<circle cx="617.3" cy="545.2" r="5" fill="#2563eb"><title>Triplo 224: distância 60,424</title></circle>
+<circle cx="638.4" cy="545.2" r="5" fill="#2563eb"><title>Triplo 225: distância 60,423</title></circle>
+<circle cx="659.5" cy="545.2" r="7" fill="#dc2626"><title>Triplo 226: distância 60,410</title></circle>
+<circle cx="680.7" cy="532.1" r="5" fill="#2563eb"><title>Triplo 227: distância 68,307</title></circle>
+<circle cx="701.8" cy="531.2" r="5" fill="#2563eb"><title>Triplo 228: distância 68,869</title></circle>
+<circle cx="723.0" cy="531.2" r="5" fill="#2563eb"><title>Triplo 229: distância 68,866</title></circle>
+<circle cx="744.1" cy="531.2" r="5" fill="#2563eb"><title>Triplo 230: distância 68,864</title></circle>
+<circle cx="765.2" cy="531.2" r="5" fill="#2563eb"><title>Triplo 231: distância 68,865</title></circle>
+<circle cx="786.4" cy="532.7" r="5" fill="#2563eb"><title>Triplo 232: distância 67,994</title></circle>
+<circle cx="807.5" cy="532.7" r="5" fill="#2563eb"><title>Triplo 233: distância 67,995</title></circle>
+<circle cx="828.6" cy="532.7" r="5" fill="#2563eb"><title>Triplo 234: distância 67,994</title></circle>
+<circle cx="849.8" cy="532.6" r="5" fill="#2563eb"><title>Triplo 235: distância 68,015</title></circle>
+<circle cx="870.9" cy="532.6" r="5" fill="#2563eb"><title>Triplo 236: distância 68,016</title></circle>
+<circle cx="892.0" cy="532.6" r="5" fill="#2563eb"><title>Triplo 237: distância 68,016</title></circle>
+<circle cx="913.2" cy="532.6" r="5" fill="#2563eb"><title>Triplo 238: distância 68,014</title></circle>
+<circle cx="934.3" cy="532.6" r="5" fill="#2563eb"><title>Triplo 239: distância 68,015</title></circle>
+<circle cx="955.5" cy="532.6" r="5" fill="#2563eb"><title>Triplo 240: distância 68,016</title></circle>
+<circle cx="976.6" cy="532.6" r="5" fill="#2563eb"><title>Triplo 241: distância 68,014</title></circle>
+<circle cx="997.7" cy="532.6" r="5" fill="#2563eb"><title>Triplo 242: distância 68,010</title></circle>
+<circle cx="1018.9" cy="532.6" r="7" fill="#16a34a"><title>Triplo 243: distância 68,011</title></circle>
+<text x="659.5" y="573.2" font-size="14" text-anchor="middle" fill="#dc2626" font-weight="bold">226 · 60.410 (mais perto)</text>
+</svg>

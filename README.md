@@ -4,7 +4,7 @@
 
 Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **300 bilhões de ordinais** — isto é, até o 300.000.000.000º primo. Sem amostragem, sem pular primo.
 
-![Triplos 201 a 243](figuras/triplos-201-243.png)
+![Triplos 201 a 243](figuras/triplos-201-243.svg)
 
 ## O que é a corrida
 
@@ -133,7 +133,7 @@ dados/
   estado-final-300b.json         estado final completo ao fechar 300 bilhões
   resumo-final-300b.json         resumo do fechamento
 figuras/
-  triplos-201-243.png            gráfico do cacho 201–243
+  triplos-201-243.svg            gráfico do cacho 201–243
 codigo/
   corrida_triplo201.cpp          motor da peneira e da classificação de eventos
   runner_triplo201.py            executor em blocos retomáveis
