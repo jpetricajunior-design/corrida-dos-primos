@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720" font-family="Arial, Helvetica, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="550" y="42" font-size="27" font-weight="bold" text-anchor="middle" fill="#111">Triplos 244–282 — a ilha dos 308 bilhões</text>
+<text x="550" y="70" font-size="16" text-anchor="middle" fill="#444">Todos T1 = T3 = T9, com o T7 na frente · Corrida dos Primos, Joel Petrica Junior</text>
+<text x="110" y="101" font-size="19" font-weight="bold" fill="#111">Onde os cachos caíram (ordinal × distância do T7)</text>
+<line x1="110" y1="345.0" x2="1040" y2="345.0" stroke="#e5e7eb"/>
+<text x="100" y="349.0" font-size="13" text-anchor="end" fill="#444">0k</text>
+<line x1="110" y1="287.5" x2="1040" y2="287.5" stroke="#e5e7eb"/>
+<text x="100" y="291.5" font-size="13" text-anchor="end" fill="#444">10k</text>
+<line x1="110" y1="230.0" x2="1040" y2="230.0" stroke="#e5e7eb"/>
+<text x="100" y="234.0" font-size="13" text-anchor="end" fill="#444">20k</text>
+<line x1="110" y1="172.5" x2="1040" y2="172.5" stroke="#e5e7eb"/>
+<text x="100" y="176.5" font-size="13" text-anchor="end" fill="#444">30k</text>
+<line x1="110" y1="115.0" x2="1040" y2="115.0" stroke="#e5e7eb"/>
+<text x="100" y="119.0" font-size="13" text-anchor="end" fill="#444">40k</text>
+<line x1="110" y1="345" x2="1040" y2="345" stroke="#dc2626" stroke-dasharray="6 4"/>
+<text x="1040" y="339" font-size="13" text-anchor="end" fill="#dc2626">quádruplo (distância 0)</text>
+<text x="110.0" y="367" font-size="13" text-anchor="middle" fill="#444">308,0B</text>
+<text x="296.0" y="367" font-size="13" text-anchor="middle" fill="#444">308,1B</text>
+<text x="482.0" y="367" font-size="13" text-anchor="middle" fill="#444">308,2B</text>
+<text x="668.0" y="367" font-size="13" text-anchor="middle" fill="#444">308,3B</text>
+<text x="854.0" y="367" font-size="13" text-anchor="middle" fill="#444">308,4B</text>
+<text x="1040.0" y="367" font-size="13" text-anchor="middle" fill="#444">308,5B</text>
+<circle cx="389.8" cy="143.2" r="4" fill="#2563eb"/>
+<circle cx="389.8" cy="143.2" r="4" fill="#2563eb"/>
+<circle cx="389.8" cy="143.2" r="4" fill="#2563eb"/>
+<circle cx="389.8" cy="143.2" r="4" fill="#2563eb"/>
+<circle cx="389.8" cy="143.2" r="4" fill="#2563eb"/>
+<circle cx="389.8" cy="143.2" r="4" fill="#2563eb"/>
+<circle cx="389.8" cy="143.2" r="4" fill="#2563eb"/>
+<circle cx="389.8" cy="143.3" r="4" fill="#2563eb"/>
+<circle cx="390.1" cy="143.9" r="4" fill="#2563eb"/>
+<circle cx="390.1" cy="143.9" r="4" fill="#2563eb"/>
+<circle cx="390.1" cy="143.9" r="4" fill="#2563eb"/>
+<circle cx="390.1" cy="143.9" r="4" fill="#2563eb"/>
+<circle cx="390.1" cy="143.9" r="4" fill="#2563eb"/>
+<circle cx="390.1" cy="143.9" r="4" fill="#2563eb"/>
+<circle cx="390.1" cy="143.9" r="4" fill="#2563eb"/>
+<circle cx="390.1" cy="143.9" r="4" fill="#2563eb"/>
+<circle cx="390.1" cy="143.9" r="4" fill="#2563eb"/>
+<circle cx="390.1" cy="143.9" r="4" fill="#2563eb"/>
+<circle cx="799.1" cy="156.6" r="4" fill="#2563eb"/>
+<circle cx="799.1" cy="156.6" r="4" fill="#2563eb"/>
+<circle cx="799.1" cy="156.6" r="4" fill="#2563eb"/>
+<circle cx="799.1" cy="156.6" r="4" fill="#2563eb"/>
+<circle cx="799.1" cy="156.6" r="4" fill="#2563eb"/>
+<circle cx="799.5" cy="156.2" r="4" fill="#2563eb"/>
+<circle cx="799.5" cy="156.2" r="4" fill="#2563eb"/>
+<circle cx="799.5" cy="156.2" r="4" fill="#2563eb"/>
+<circle cx="799.5" cy="156.2" r="4" fill="#2563eb"/>
+<circle cx="799.5" cy="156.2" r="4" fill="#2563eb"/>
+<circle cx="799.5" cy="156.1" r="4" fill="#2563eb"/>
+<circle cx="799.5" cy="156.1" r="4" fill="#2563eb"/>
+<circle cx="799.5" cy="156.1" r="4" fill="#2563eb"/>
+<circle cx="799.9" cy="156.8" r="4" fill="#2563eb"/>
+<circle cx="799.9" cy="156.8" r="4" fill="#2563eb"/>
+<circle cx="800.0" cy="157.2" r="4" fill="#2563eb"/>
+<circle cx="802.3" cy="160.1" r="4" fill="#2563eb"/>
+<circle cx="802.3" cy="160.1" r="4" fill="#2563eb"/>
+<circle cx="816.1" cy="164.0" r="4" fill="#dc2626"/>
+<circle cx="816.1" cy="164.0" r="4" fill="#2563eb"/>
+<circle cx="816.1" cy="164.0" r="4" fill="#dc2626"/>
+<text x="389.8" y="150" font-size="14" text-anchor="middle" fill="#111">244–261</text>
+<text x="799.1" y="150" font-size="14" text-anchor="middle" fill="#111">262–282</text>
+<text x="110" y="416" font-size="19" font-weight="bold" fill="#111">Distância do T7 por número do triplo</text>
+<line x1="110" y1="650.0" x2="1040" y2="650.0" stroke="#e5e7eb"/>
+<text x="100" y="654.0" font-size="13" text-anchor="end" fill="#444">0k</text>
+<line x1="110" y1="595.0" x2="1040" y2="595.0" stroke="#e5e7eb"/>
+<text x="100" y="599.0" font-size="13" text-anchor="end" fill="#444">10k</text>
+<line x1="110" y1="540.0" x2="1040" y2="540.0" stroke="#e5e7eb"/>
+<text x="100" y="544.0" font-size="13" text-anchor="end" fill="#444">20k</text>
+<line x1="110" y1="485.0" x2="1040" y2="485.0" stroke="#e5e7eb"/>
+<text x="100" y="489.0" font-size="13" text-anchor="end" fill="#444">30k</text>
+<line x1="110" y1="430.0" x2="1040" y2="430.0" stroke="#e5e7eb"/>
+<text x="100" y="434.0" font-size="13" text-anchor="end" fill="#444">40k</text>
+<line x1="110" y1="650" x2="1040" y2="650" stroke="#dc2626" stroke-dasharray="6 4"/>
+<text x="1040" y="644" font-size="13" text-anchor="end" fill="#dc2626">quádruplo (distância 0)</text>
+<text x="110.0" y="672" font-size="13" text-anchor="middle" fill="#444">244</text>
+<text x="256.8" y="672" font-size="13" text-anchor="middle" fill="#444">250</text>
+<text x="501.6" y="672" font-size="13" text-anchor="middle" fill="#444">260</text>
+<text x="746.3" y="672" font-size="13" text-anchor="middle" fill="#444">270</text>
+<text x="1040.0" y="672" font-size="13" text-anchor="middle" fill="#444">282</text>
+<circle cx="110.0" cy="457.0" r="4" fill="#2563eb"/>
+<circle cx="134.5" cy="457.0" r="4" fill="#2563eb"/>
+<circle cx="158.9" cy="457.0" r="4" fill="#2563eb"/>
+<circle cx="183.4" cy="457.0" r="4" fill="#2563eb"/>
+<circle cx="207.9" cy="457.0" r="4" fill="#2563eb"/>
+<circle cx="232.4" cy="457.0" r="4" fill="#2563eb"/>
+<circle cx="256.8" cy="457.0" r="4" fill="#2563eb"/>
+<circle cx="281.3" cy="457.1" r="4" fill="#2563eb"/>
+<circle cx="305.8" cy="457.7" r="4" fill="#2563eb"/>
+<circle cx="330.3" cy="457.7" r="4" fill="#2563eb"/>
+<circle cx="354.7" cy="457.7" r="4" fill="#2563eb"/>
+<circle cx="379.2" cy="457.7" r="4" fill="#2563eb"/>
+<circle cx="403.7" cy="457.7" r="4" fill="#2563eb"/>
+<circle cx="428.2" cy="457.7" r="4" fill="#2563eb"/>
+<circle cx="452.6" cy="457.7" r="4" fill="#2563eb"/>
+<circle cx="477.1" cy="457.7" r="4" fill="#2563eb"/>
+<circle cx="501.6" cy="457.7" r="4" fill="#2563eb"/>
+<circle cx="526.1" cy="457.7" r="4" fill="#2563eb"/>
+<circle cx="550.5" cy="469.8" r="4" fill="#2563eb"/>
+<circle cx="575.0" cy="469.8" r="4" fill="#2563eb"/>
+<circle cx="599.5" cy="469.8" r="4" fill="#2563eb"/>
+<circle cx="623.9" cy="469.8" r="4" fill="#2563eb"/>
+<circle cx="648.4" cy="469.7" r="4" fill="#2563eb"/>
+<circle cx="672.9" cy="469.4" r="4" fill="#2563eb"/>
+<circle cx="697.4" cy="469.4" r="4" fill="#2563eb"/>
+<circle cx="721.8" cy="469.4" r="4" fill="#2563eb"/>
+<circle cx="746.3" cy="469.4" r="4" fill="#2563eb"/>
+<circle cx="770.8" cy="469.4" r="4" fill="#2563eb"/>
+<circle cx="795.3" cy="469.4" r="4" fill="#2563eb"/>
+<circle cx="819.7" cy="469.3" r="4" fill="#2563eb"/>
+<circle cx="844.2" cy="469.4" r="4" fill="#2563eb"/>
+<circle cx="868.7" cy="470.0" r="4" fill="#2563eb"/>
+<circle cx="893.2" cy="470.0" r="4" fill="#2563eb"/>
+<circle cx="917.6" cy="470.4" r="4" fill="#2563eb"/>
+<circle cx="942.1" cy="473.1" r="4" fill="#2563eb"/>
+<circle cx="966.6" cy="473.1" r="4" fill="#2563eb"/>
+<circle cx="991.1" cy="476.8" r="4" fill="#dc2626"/>
+<circle cx="1015.5" cy="476.8" r="4" fill="#2563eb"/>
+<circle cx="1040.0" cy="476.8" r="4" fill="#dc2626"/>
+<text x="550" y="700" font-size="14" text-anchor="middle" fill="#444">Vermelho: triplos 280 e 282, T7 a 31.483 — o mais perto do quádruplo até 310 bilhões de ordinais.</text>
+</svg>

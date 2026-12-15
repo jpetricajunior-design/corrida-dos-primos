@@ -2,7 +2,9 @@
 
 **Autor da corrida: Joel Petrica Junior**
 
-Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **300 bilhões de ordinais** — isto é, até o 300.000.000.000º primo. Sem amostragem, sem pular primo.
+Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **310 bilhões de ordinais** — isto é, até o 310.000.000.000º primo. Sem amostragem, sem pular primo.
+
+![Triplos 244 a 282](figuras/triplos-244-282.svg)
 
 ![Triplos 201 a 243](figuras/triplos-201-243.svg)
 
@@ -100,18 +102,59 @@ Os terminais não quadráticos 3 e 7 terminaram acima de 25% cada um; os quadrá
 
 O estado final completo está em [`dados/estado-final-300b.json`](dados/estado-final-300b.json) e um resumo em [`dados/resumo-final-300b.json`](dados/resumo-final-300b.json).
 
+## Extensão: 300 a 310 bilhões — a ilha dos 308 bilhões
+
+Em 15 de dezembro de 2026, a pedido de Joel, a corrida foi estendida por mais **10 bilhões de ordinais**, do fechamento em 300 bilhões até exatamente **310.000.000.000 ordinais**, primo a primo, sem pular nenhum, em busca de novas ilhas de triplos. O trecho levou 11min09s de parede, sem queda, com a invariante `T1+T3+T7+T9 = ordinal−2` conferida em cada bloco.
+
+A ilha apareceu. Depois de um deserto de **19.953.699.630 ordinais** desde o triplo 243, vieram **39 triplos novos (244–282), todos no padrão T1=T3=T9**, com o T7 sozinho na frente — o mesmo desenho do cacho 201–243, mas bem mais perto do quádruplo. A tabela completa está em [`dados/triplos-244-282.csv`](dados/triplos-244-282.csv).
+
+| Subcacho | Ordinais | Janela | Triplos |
+|---|---|---|---|
+| 244–261 | 308.150.445.331–308.150.583.282 | 137.951 | 18 |
+| (salto) | — | 219.917.816 sem triplo | — |
+| 262–282 | 308.370.501.098–308.379.608.985 | 9.107.887 | 21 |
+| **244–282** | **308.150.445.331–308.379.608.985** | **229.163.654** | **39** |
+
+Detalhes da ilha:
+
+- Nos 39 triplos, a distância do T7 aos três empatados ficou entre **31.483 e 35.091** — contra 60.410 a 100.321 no cacho 201–243. O plano T1=T3=T9 fechou de novo, e a terceira dimensão chegou mais perto.
+- O mais perto do quádruplo (gap zero) até hoje foi **31.483**, nos triplos **280** (ordinal 308.379.608.897) e **282** (ordinal 308.379.608.985).
+- Com a ilha, **T1=T3=T9 virou o padrão campeão de triplos, com 111** acumulados.
+- Depois do triplo 282, nenhum triplo novo até 310 bilhões: 1.620.391.015 ordinais sem triplo.
+- No trecho de 300 a 310 bilhões não houve nenhum duplo-duplo (ABBA/AABB/ABAB = 0) e nenhum quádruplo. Pares simples no trecho: 790.195.
+
+## Fechamento atual: 310 bilhões de ordinais
+
+A corrida parou exatamente no limite combinado, sem processar nenhum primo além dele:
+
+| | |
+|---|---|
+| Ordinal final | **310.000.000.000** |
+| Último primo | **8.922.446.892.487** |
+| T7 | **77.500.018.512 (líder)** |
+| T1 | 77.500.004.638 |
+| T3 | 77.499.998.481 |
+| T9 | 77.499.978.367 |
+| Amplitude (maior − menor) | 40.145 |
+| Triplos acumulados | **282** |
+| Quádruplos acumulados | **0** |
+
+O estado final completo está em [`dados/estado-final-310b.json`](dados/estado-final-310b.json) e um resumo em [`dados/resumo-final-310b.json`](dados/resumo-final-310b.json). Os arquivos do fechamento anterior, em 300 bilhões, foram mantidos como histórico.
+
+> **Regra de atualização (decisão de Joel, 15 de dezembro de 2026):** sempre que a corrida achar triplos novos, este repositório é atualizado com a tabela, o estado e o gráfico do trecho novo.
+
 ## Método
 
 - **Peneira segmentada** (somente ímpares, com pré-peneira para os primos pequenos 3, 5, 7, 11, 13), com trabalhadores em paralelo gerando segmentos e uma única linha de execução registrando os primos **em ordem estritamente crescente, um a um** — sem amostragem, sem salto, sem reordenação.
 - A cada primo, o contador do seu terminal é incrementado e o estado dos quatro contadores é classificado (par simples, duplo-duplo por padrão, triplo, quádruplo).
 - O trabalho é dividido em **blocos retomáveis**: ao fim de cada bloco, o estado (ordinal completo, último primo, próximo valor a examinar, quatro contadores, contagens acumuladas) é gravado de forma atômica. Um bloco interrompido não conta nada até ser refeito e validado.
-- **Limite exato de ordinal dentro do motor:** a parada em 300.000.000.000 aconteceu no próprio primo desse ordinal, sem processar nenhum primo além.
+- **Limite exato de ordinal dentro do motor:** as paradas em 300.000.000.000 e em 310.000.000.000 aconteceram no próprio primo desse ordinal, sem processar nenhum primo além.
 - Validações em cada bloco: ordinal inicial confere com o estado anterior; o aumento de ordinal confere com a quantidade de primos do bloco; a invariante `T1+T3+T7+T9 = ordinal−2` é verificada; o ordinal nunca passa do limite. O motor foi validado reproduzindo exatamente o checkpoint de 250 bilhões a partir de 249 bilhões.
 - Definições exatas de evento: triplo = exatamente três contadores iguais e o quarto diferente (quádruplo não é triplo); duplo-duplo nomeado pelas igualdades (AABB, ABBA, ABAB), com os dois valores de par distintos. Empate de contadores não se confunde com empate na liderança.
 
 ## Como reproduzir
 
-O código usado no trecho de 250 a 300 bilhões está em [`codigo/`](codigo/):
+O código usado nos trechos de 250 a 300 e de 300 a 310 bilhões está em [`codigo/`](codigo/):
 
 - `corrida_triplo201.cpp` — o motor (peneira segmentada + classificação de eventos + limite exato de ordinal).
 - `runner_triplo201.py` — o executor em blocos retomáveis, com estado atômico em `estado.json`.
@@ -122,18 +165,22 @@ Compilação do motor:
 g++ -O3 -march=native -std=c++17 -pthread -o corrida_triplo201 codigo/corrida_triplo201.cpp
 ```
 
-O runner retoma do estado gravado e avança em blocos até o limite de ordinal configurado, registrando cada evento (triplo, quádruplo, duplo-duplo) com ordinal, primo e os quatro contadores. Para reproduzir o trecho publicado, parta do checkpoint de 250 bilhões de ordinais da tabela acima (próximo valor a examinar: 7.139.717.438.958) com limite de ordinal 300.000.000.000.
+O runner retoma do estado gravado e avança em blocos até o limite de ordinal configurado, registrando cada evento (triplo, quádruplo, duplo-duplo) com ordinal, primo e os quatro contadores. Para reproduzir o trecho publicado, parta do checkpoint de 250 bilhões de ordinais da tabela acima (próximo valor a examinar: 7.139.717.438.958) com limite de ordinal 310.000.000.000 (ou 300.000.000.000 para o fechamento anterior).
 
 ## Conteúdo deste repositório
 
 ```
 README.md                        este arquivo
 dados/
-  triplos-201-243.csv            os 43 triplos novos (número, ordinal, primo, padrão, T1/T3/T7/T9, distância do T7)
-  estado-final-300b.json         estado final completo ao fechar 300 bilhões
-  resumo-final-300b.json         resumo do fechamento
+  triplos-201-243.csv            os 43 triplos do cacho (número, ordinal, primo, padrão, T1/T3/T7/T9, distância do T7)
+  triplos-244-282.csv            os 39 triplos da ilha dos 308 bilhões (mesmas colunas)
+  estado-final-300b.json         estado final completo ao fechar 300 bilhões (histórico)
+  resumo-final-300b.json         resumo do fechamento em 300 bilhões (histórico)
+  estado-final-310b.json         estado final completo ao fechar 310 bilhões
+  resumo-final-310b.json         resumo do fechamento em 310 bilhões
 figuras/
   triplos-201-243.svg            gráfico do cacho 201–243
+  triplos-244-282.svg            gráfico da ilha 244–282
 codigo/
   corrida_triplo201.cpp          motor da peneira e da classificação de eventos
   runner_triplo201.py            executor em blocos retomáveis
