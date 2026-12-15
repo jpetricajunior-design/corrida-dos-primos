@@ -1,0 +1,18 @@
+{
+  "ordinal_completo": 300000000000,
+  "ultimo_primo": 8624419641811,
+  "proximo_inicio_valor": 8624419641812,
+  "T1": 74999984075,
+  "T3": 75000020361,
+  "T7": 75000029084,
+  "T9": 74999966478,
+  "triplos_acumulados": 243,
+  "quadruplos_acumulados": 0,
+  "event_ties_acumulados": 21914882,
+  "blocos_completos": 91,
+  "limite_ordinal": 300000000000,
+  "limite_atingido": true,
+  "atualizado_em": "2026-12-15T03:00:54",
+  "amplitude": 62606,
+  "lider": "T7"
+}

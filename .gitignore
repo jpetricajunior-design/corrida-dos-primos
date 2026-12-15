@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+corrida_triplo201
+estado.json
+runner.lock
+*.log
