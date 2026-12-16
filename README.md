@@ -4,6 +4,10 @@
 
 Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **500 bilhões de ordinais** — isto é, até o 500.000.000.000º primo. Sem amostragem, sem pular primo.
 
+![Corrida dos Primos — cortes de 1 bilhão, 0 a 500 bilhões de ordinais](figuras/corrida-cortes-1b-grafico.svg)
+
+Contadores T1/T3/T7/T9 em desvio da média, amplitude e miolo, nos 500 cortes de 1 bilhão de ordinais ([dados/cortes-1b-0-500b.csv](dados/cortes-1b-0-500b.csv)), sem suavização.
+
 ![Triplos 244 a 282](figuras/triplos-244-282.svg)
 
 ![Triplos 201 a 243](figuras/triplos-201-243.svg)
@@ -228,12 +232,15 @@ dados/
   relatorio-empates-0-500b.md    relatório de todos os empates, do zero a 500 bilhões de ordinais
   duplo-duplos-abba-200b-250b.csv os 50 duplo-duplos ABBA nº 786–835, um a um (recálculo)
   pares-por-padrao-0-500b.csv    pares simples por padrão: 0–250B, 250B–500B e total 0–500B
+  cortes-1b-0-500b.csv           contadores T1/T3/T7/T9 e último primo em cada corte de 1 bilhão, 1B a 500B
 figuras/
+  corrida-cortes-1b-grafico.svg  gráfico dos cortes de 1 bilhão, 0 a 500 bilhões de ordinais
   triplos-201-243.svg            gráfico do cacho 201–243
   triplos-244-282.svg            gráfico da ilha 244–282
 codigo/
   corrida_triplo201.cpp          motor da peneira e da classificação de eventos
   runner_triplo201.py            executor em blocos retomáveis
+  motor_cortes.cpp               motor dos cortes de 1 bilhão a partir dos checkpoints de bloco
 ```
 
 ## Licença
