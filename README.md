@@ -141,7 +141,7 @@ A corrida parou exatamente no limite combinado, sem processar nenhum primo além
 
 O estado final completo está em [`dados/estado-final-310b.json`](dados/estado-final-310b.json) e um resumo em [`dados/resumo-final-310b.json`](dados/resumo-final-310b.json). Os arquivos do fechamento anterior, em 300 bilhões, foram mantidos como histórico.
 
-> **Regra de atualização (decisão de Joel, 15 de dezembro de 2026):** sempre que a corrida achar triplos novos, este repositório é atualizado com a tabela, o estado e o gráfico do trecho novo. Em 16 de dezembro de 2026 Joel mandou publicar também o fechamento em 500 bilhões e o relatório de empates assim mesmo, com as ressalvas registradas, para atualizar depois quando o que falta for encontrado.
+> **Regra de atualização (decisão de Joel, 15 de dezembro de 2026):** sempre que a corrida achar triplos novos, este repositório é atualizado com a tabela, o estado e o gráfico do trecho novo. Em 16 de dezembro de 2026 Joel mandou publicar também o fechamento em 500 bilhões e o relatório de empates assim mesmo, com as ressalvas registradas; no mesmo dia, a pedido dele, as duas lacunas foram fechadas por recálculo primo a primo e este repositório foi atualizado.
 
 ## Extensão: 310 a 500 bilhões — sem triplo novo, com surpresa nos duplo-duplos
 
@@ -180,10 +180,10 @@ O relatório completo está em [`dados/relatorio-empates-0-500b.md`](dados/relat
 | Quádruplos | 0 |
 | **Event ties** | **28.845.209** |
 
-Ressalvas honestas, registradas no relatório e publicadas assim mesmo por decisão de Joel em 16 de dezembro de 2026, para atualizar depois quando o que falta for encontrado:
+As duas lacunas da primeira versão foram **fechadas por recálculo primo a primo em 16 de dezembro de 2026**, de 200B a 500B ordinais, reproduzindo exatamente os fechamentos de 250B, 300B, 310B, 320B, 330B, 350B e 500B:
 
-- A **lista individual dos 50 duplo-duplos ABBA entre 200 e 250 bilhões nunca foi gerada** (o motor daquele trecho rodou com o ledger de eventos desligado). Existe o agregado por padrão — 835 ABBA em 250 bilhões, confirmado por subtração dos checkpoints de 200 e 250 bilhões — e o último evento do trecho (ordinal 247.797.582.170), mas não a lista um a um.
-- A **divisão de pares simples por padrão só existe até 250 bilhões**; depois disso, só o total por trecho (9.129.496 pares de 250 a 500 bilhões, sem repartição por padrão salva).
+- **Os 50 duplo-duplos ABBA entre 200 e 250 bilhões** (nº 786 a 835) estão listados um a um em [`dados/duplo-duplos-abba-200b-250b.csv`](dados/duplo-duplos-abba-200b-250b.csv), com ordinal, primo e os quatro contadores — do ordinal 239.994.457.034 ao 247.797.582.170.
+- **Pares simples por padrão, completo 0–500B**, em [`dados/pares-por-padrao-0-500b.csv`](dados/pares-por-padrao-0-500b.csv): T1=T9 12.440.186 (43,13%) · T3=T7 8.650.951 (29,99%) · T1=T7 2.648.916 · T1=T3 1.878.045 · T7=T9 1.848.548 · T3=T9 1.377.434. Total 28.844.080, soma conferida.
 
 Este relatório é só da corrida original por ordinais. A corrida das lideranças (0 a 18,3 trilhões em valor) é outra corrida, com repositório próprio, e não entra aqui.
 
@@ -223,9 +223,11 @@ dados/
   estado-final-310b.json         estado final completo ao fechar 310 bilhões (histórico)
   resumo-final-310b.json         resumo do fechamento em 310 bilhões (histórico)
   estado-final-500b.json         estado final completo ao fechar 500 bilhões
-  resumo-final-500b.json         resumo do fechamento em 500 bilhões, com os empates 0–500B e as ressalvas
+  resumo-final-500b.json         resumo do fechamento em 500 bilhões, com os empates 0–500B
   marcos-350-500b.json           marcos exatos a cada 5 bilhões de ordinais, de 355B a 500B
   relatorio-empates-0-500b.md    relatório de todos os empates, do zero a 500 bilhões de ordinais
+  duplo-duplos-abba-200b-250b.csv os 50 duplo-duplos ABBA nº 786–835, um a um (recálculo)
+  pares-por-padrao-0-500b.csv    pares simples por padrão: 0–250B, 250B–500B e total 0–500B
 figuras/
   triplos-201-243.svg            gráfico do cacho 201–243
   triplos-244-282.svg            gráfico da ilha 244–282

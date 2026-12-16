@@ -38,23 +38,23 @@ Total 0–500B: **28.844.080** ordinais com exatamente um par igual.
 
 Cada linha confere: pares + triplos + duplo-duplos do trecho = aumento dos event ties acumulados.
 
-### Por padrão de par — só até 250B
+### Por padrão de par — completo, 0–500B
 
-A divisão por padrão existe registrada até 250B ordinais (relatório original). Depois de 250B, os pares foram contados no total por trecho, sem divisão por padrão salva — não dá para repartir os 9.129.496 pares de 250B–500B por padrão sem recalcular.
+A divisão até 250B vem do registro original. A divisão de 250B a 500B foi fechada por recálculo primo a primo em 16 de dezembro de 2026 (ver "Recálculo que fechou as lacunas" no fim), reproduzindo exatamente os fechamentos de 300B, 310B, 320B, 330B, 350B e 500B.
 
-| Par (0–250B) | Ordinais | % dos pares simples |
-|---|---:|---:|
-| T1=T9 | 7.982.224 | 40,49% |
-| T3=T7 | 7.401.061 | 37,54% |
-| T1=T3 | 1.407.524 | 7,14% |
-| T1=T7 | 1.351.839 | 6,86% |
-| T3=T9 | 867.233 | 4,40% |
-| T7=T9 | 704.703 | 3,57% |
-| **Total** | **19.714.584** | 100% |
+| Par | 0–250B | 250B–500B | Total 0–500B | % dos pares simples |
+|---|---:|---:|---:|---:|
+| T1=T9 | 7.982.224 | 4.457.962 | **12.440.186** | 43,13% |
+| T3=T7 | 7.401.061 | 1.249.890 | **8.650.951** | 29,99% |
+| T1=T7 | 1.351.839 | 1.297.077 | **2.648.916** | 9,18% |
+| T1=T3 | 1.407.524 | 470.521 | **1.878.045** | 6,51% |
+| T7=T9 | 704.703 | 1.143.845 | **1.848.548** | 6,41% |
+| T3=T9 | 867.233 | 510.201 | **1.377.434** | 4,78% |
+| **Total** | **19.714.584** | **9.129.496** | **28.844.080** | 100% |
 
-Leitura: os pares "de mesmo tipo" dominam — quadráticos entre si (T1=T9) e não-quadráticos entre si (T3=T7) somam 78,0% dos pares simples até 250B.
+Leitura: os pares "de mesmo tipo" dominam — quadráticos entre si (T1=T9) e não-quadráticos entre si (T3=T7) somam 73,1% dos pares simples de 0 a 500B (eram 78,0% até 250B; depois de 250B, com o T7 desabando e trocando de papel, os pares cruzados ganharam peso).
 
-Hierarquias registradas até 250B: H1 (duplos simples não adjacentes) 10.201.296; H2 (duplos simples adjacentes) 9.513.288; H3 (duplo-duplo) 835; H4 (duplo-duplo alternado) 0; H5 (triplos) 91; H6 (triplos) 109; H7 (quádruplos) 0. H1+H2 = 19.714.584, igual à soma dos padrões de par acima; H5+H6 = 200 triplos.
+Hierarquias registradas até 250B: H1 (duplos simples não adjacentes) 10.201.296; H2 (duplos simples adjacentes) 9.513.288; H3 (duplo-duplo) 835; H4 (duplo-duplo alternado) 0; H5 (triplos) 91; H6 (triplos) 109; H7 (quádruplos) 0. H1+H2 = 19.714.584, igual à soma dos padrões de par até 250B; H5+H6 = 200 triplos.
 
 ## 2. Duplo-duplos
 
@@ -62,11 +62,11 @@ Total 0–500B: **847**.
 
 | Padrão | Total | Registro |
 |---|---:|---|
-| ABBA (T1=T9 e T3=T7) | **835** | 785 verificados um a um até 200B + 50 entre 200B e 250B confirmados no agregado por padrão (ver ressalva abaixo) |
+| ABBA (T1=T9 e T3=T7) | **835** | Todos um a um: 785 até 200B + 50 entre 200B e 250B recuperados por recálculo (tabela em `dados/duplo-duplos-abba-200b-250b.csv`) |
 | AABB (T1=T3 e T7=T9) | 12 | Todos nos 364B, registrados um a um |
 | ABAB (T1=T7 e T3=T9) | 0 | Nenhum registrado nos trechos medidos com ledger |
 
-História: até 250B, 835 duplo-duplos acumulados, todos ABBA. Os 785 até 200B têm ledger individual conferido. Os 50 entre 200B e 250B foram confirmados como ABBA no agregado: subtraindo as estatísticas por padrão do checkpoint de 200B das do checkpoint de 250B, ABBA vai de 785 a 835 (+50), AABB e ABAB ficam em 0, e só os pares T1=T9 (+1.380.668) e T3=T7 (+1.080.878) cresceram no trecho — pares + 50 duplo-duplos conferem com o aumento dos event ties. O último duplo-duplo desse trecho foi no ordinal 247.797.582.170 (primo 7.074.543.460.373). De 250B a 350B, nenhum duplo-duplo novo. Nos 364B apareceram **12 AABB**, padrão inédito na corrida até então: um isolado no ordinal 364.302.472.342 (primo 10.546.387.877.917; T1=T3=91.075.642.422, T7=T9=91.075.593.748) e 11 em cacho entre os ordinais 364.973.401.072 e 364.974.289.514, com os dois pares separados por 47.835 a 48.674. Depois disso, nenhum duplo-duplo novo até 500B.
+História: até 250B, 835 duplo-duplos acumulados, todos ABBA. Os 785 até 200B têm ledger individual conferido. Os 50 entre 200B e 250B foram recuperados um a um por recálculo primo a primo em 16 de dezembro de 2026: são os eventos nº 786 a 835, todos ABBA, do ordinal 239.994.457.034 (primo 6.843.797.076.617) ao ordinal 247.797.582.170 (primo 7.074.543.460.373, o último já conhecido do agregado). A tabela completa, com ordinal, primo e os quatro contadores de cada um, está em `dados/duplo-duplos-abba-200b-250b.csv`. De 250B a 350B, nenhum duplo-duplo novo. Nos 364B apareceram **12 AABB**, padrão inédito na corrida até então: um isolado no ordinal 364.302.472.342 (primo 10.546.387.877.917; T1=T3=91.075.642.422, T7=T9=91.075.593.748) e 11 em cacho entre os ordinais 364.973.401.072 e 364.974.289.514, com os dois pares separados por 47.835 a 48.674. Depois disso, nenhum duplo-duplo novo até 500B.
 
 ## 3. Triplos
 
@@ -98,14 +98,14 @@ Participação nos 282 triplos: T1 em 255 (90,4%), T9 em 218, T3 em 202, T7 em 1
 
 **Zero** em 500 bilhões de ordinais. O mais perto foi a distância de 31.483 do T7 na ilha 244–282.
 
-## O que não está registrado (verdade sem enfeite)
+## Recálculo que fechou as lacunas (16 de dezembro de 2026)
 
-- **Lista individual dos 50 duplo-duplos ABBA entre 200B e 250B nunca foi gerada:** o motor daquele trecho rodou com o ledger de eventos desligado (`event_ledger_in_200B_250B: false` no manifest do pacote validado). Existe o agregado por padrão (835 ABBA em 250B, confirmado por subtração dos checkpoints de 200B e 250B) e o último evento do trecho (ordinal 247.797.582.170), mas não a lista um a um com ordinal e primo de cada um. Para ter a lista, só recalculando o trecho ou se existir cópia em outro arquivo do autor.
-- **Divisão de pares simples por padrão depois de 250B** não foi salva: de 250B a 500B há o total por trecho (9.129.496 pares), sem repartição T1=T9, T3=T7 etc. Recalcular exigiria repeneirar o trecho contando padrão.
-- **Publicado assim mesmo, por decisão de Joel em 16 de dezembro de 2026**, com estas ressalvas. Este relatório será atualizado quando o que falta for encontrado.
-- Hierarquias H1–H7 detalhadas só existem até 250B; depois disso, o registro é por categoria (par simples, duplo-duplo, triplo, quádruplo) e por evento individual de triplo/duplo-duplo.
-- Este relatório é só da corrida original por ordinais. A corrida das lideranças (0 a 18,3 trilhões em valor, outra corrida) não entra aqui.
+A primeira versão deste relatório foi publicada assim mesmo, por decisão de Joel, com duas ressalvas: a lista individual dos 50 duplo-duplos ABBA de 200B–250B nunca tinha sido gerada (ledger desligado naquele trecho) e a divisão de pares por padrão depois de 250B não tinha sido salva. A pedido de Joel, as duas lacunas foram fechadas por recálculo primo a primo, sem pular, de 200B a 500B ordinais, partindo do checkpoint de 200B (ordinal 200.000.000.000, último primo 5.665.449.960.167) em diretório separado, sem tocar no estado oficial.
+
+Validações que bateram exatamente: checkpoint de 250B (contadores, último primo, 50 duplo-duplos todos ABBA, último no ordinal 247.797.582.170, pares do trecho só T1=T9 e T3=T7 somando com os 50 no aumento dos event ties); fechamentos de 300B, 310B, 320B, 330B, 350B e 500B (contadores, último primo, triplos 43+39 e depois nenhum, 12 AABB nos 364B, pares simples por trecho e event ties acumulados 28.845.209). Nenhuma divergência.
+
+O que continua sem registro detalhado: as hierarquias H1–H7 só existem até 250B; depois disso, o registro é por categoria (par simples por padrão, duplo-duplo, triplo, quádruplo) e por evento individual de triplo/duplo-duplo. Este relatório é só da corrida original por ordinais. A corrida das lideranças (0 a 18,3 trilhões em valor, outra corrida) não entra aqui.
 
 ## Fontes
 
-Checkpoint de 250B e relatório original de Joel (event ties 19.715.619, hierarquias e pares); estado salvo em `corrida-primos/triplo201/estado.json` (500B exatos, event ties 28.845.209, 282 triplos, 0 quádruplos, 93 eventos pós-201 registrados um a um: 81 triplos 202–282 e 12 duplo-duplos AABB); marcos de 5B em `marcos-350-500b.json`; resumos de fechamento de 300B e 310B no repositório local. Todas as somas deste relatório foram conferidas contra os event ties acumulados de cada fechamento.
+Checkpoint de 250B e relatório original de Joel (event ties 19.715.619, hierarquias e pares); estado salvo em `corrida-primos/triplo201/estado.json` (500B exatos, event ties 28.845.209, 282 triplos, 0 quádruplos, 93 eventos pós-201 registrados um a um: 81 triplos 202–282 e 12 duplo-duplos AABB); marcos de 5B em `marcos-350-500b.json`; resumos de fechamento de 300B e 310B no repositório local. Todas as somas deste relatório foram conferidas contra os event ties acumulados de cada fechamento. Recálculo de 200B a 500B em 16 de dezembro de 2026: estado, log e eventos em `corrida-primos/recalculo-empates/` no arquivo do autor; tabela dos 50 ABBA e pares por padrão publicados junto deste relatório.

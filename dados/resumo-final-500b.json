@@ -37,9 +37,21 @@
     "quadruplos": 0,
     "event_ties": 28845209
   },
-  "ressalvas": [
-    "Lista individual dos 50 duplo-duplos ABBA entre 200B e 250B nunca foi gerada (ledger desligado); existe o agregado por padrao e o ultimo evento, ordinal 247797582170.",
-    "Divisao de pares simples por padrao so existe ate 250B ordinais; depois disso so o total por trecho.",
-    "Relatorio publicado assim mesmo por decisao de Joel em 2026-12-16; sera atualizado quando o que falta for encontrado."
-  ]
+  "pares_por_padrao_0_500b": {
+    "T1=T9": 12440186,
+    "T3=T7": 8650951,
+    "T1=T7": 2648916,
+    "T1=T3": 1878045,
+    "T7=T9": 1848548,
+    "T3=T9": 1377434
+  },
+  "pares_por_padrao_250_500b": {
+    "T1=T9": 4457962,
+    "T3=T7": 1249890,
+    "T1=T7": 1297077,
+    "T1=T3": 470521,
+    "T7=T9": 1143845,
+    "T3=T9": 510201
+  },
+  "lacunas_fechadas_recalculo": "2026-12-16: recalculo primo a primo 200B-500B ordinais recuperou os 50 duplo-duplos ABBA de 200B-250B um a um (dados/duplo-duplos-abba-200b-250b.csv) e a divisao de pares por padrao 250B-500B (dados/pares-por-padrao-0-500b.csv), reproduzindo exatamente os fechamentos de 250B, 300B, 310B, 320B, 330B, 350B e 500B."
 }
