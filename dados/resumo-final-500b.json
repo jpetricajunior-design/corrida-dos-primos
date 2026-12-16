@@ -1,0 +1,45 @@
+{
+  "ordinal_completo": 500000000000,
+  "ultimo_primo": 14638944639703,
+  "proximo_inicio_valor": 14638944639704,
+  "T1": 124999981394,
+  "T3": 125000053935,
+  "T7": 125000034006,
+  "T9": 124999930663,
+  "ordem": [
+    "T3",
+    "T7",
+    "T1",
+    "T9"
+  ],
+  "lider": "T3",
+  "margem_lider": 19929,
+  "amplitude": 123272,
+  "miolo_2o_ao_4o": 103343,
+  "triplos_acumulados": 282,
+  "quadruplos_acumulados": 0,
+  "event_ties_acumulados": 28845209,
+  "limite_ordinal": 500000000000,
+  "limite_atingido": true,
+  "atualizado_em": "2026-12-16T04:24:15",
+  "trecho": "310B-500B ordinais, extensoes a pedido de Joel em 2026-12-15 (fechar em 350B e depois em 500B, relatorio a cada 5B no trecho final)",
+  "triplos_novos_no_trecho": 0,
+  "vazio_desde_triplo_282_ordinais": 191620391015,
+  "duplo_duplos_novos_no_trecho": 12,
+  "duplo_duplos_novos_padrao": "AABB (T1=T3 e T7=T9), todos nos 364B",
+  "empates_0_500b": {
+    "pares_simples": 28844080,
+    "duplo_duplos": 847,
+    "duplo_duplos_ABBA": 835,
+    "duplo_duplos_AABB": 12,
+    "duplo_duplos_ABAB": 0,
+    "triplos": 282,
+    "quadruplos": 0,
+    "event_ties": 28845209
+  },
+  "ressalvas": [
+    "Lista individual dos 50 duplo-duplos ABBA entre 200B e 250B nunca foi gerada (ledger desligado); existe o agregado por padrao e o ultimo evento, ordinal 247797582170.",
+    "Divisao de pares simples por padrao so existe ate 250B ordinais; depois disso so o total por trecho.",
+    "Relatorio publicado assim mesmo por decisao de Joel em 2026-12-16; sera atualizado quando o que falta for encontrado."
+  ]
+}

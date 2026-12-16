@@ -2,7 +2,7 @@
 
 **Autor da corrida: Joel Petrica Junior**
 
-Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **310 bilhões de ordinais** — isto é, até o 310.000.000.000º primo. Sem amostragem, sem pular primo.
+Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **500 bilhões de ordinais** — isto é, até o 500.000.000.000º primo. Sem amostragem, sem pular primo.
 
 ![Triplos 244 a 282](figuras/triplos-244-282.svg)
 
@@ -22,7 +22,7 @@ A corrida nasceu da caça ao **"gap zero"**: o instante em que os quatro contado
 
 - **Quádruplo (gap zero):** os quatro contadores iguais, T1 = T3 = T7 = T9.
 - **Triplo:** exatamente três contadores iguais e o quarto diferente. Um quádruplo **não** é contado como triplo.
-- **Duplo-duplo:** dois pares iguais, com valores distintos entre os pares. Os padrões possíveis são nomeados pelas igualdades: **AABB** (T1=T3 e T7=T9), **ABBA** (T1=T9 e T3=T7) e **ABAB** (T1=T7 e T3=T9). Nos dados de Joel até 250 bilhões de ordinais, o único padrão de duplo-duplo verificado foi **ABBA**, com 835 eventos acumulados.
+- **Duplo-duplo:** dois pares iguais, com valores distintos entre os pares. Os padrões possíveis são nomeados pelas igualdades: **AABB** (T1=T3 e T7=T9), **ABBA** (T1=T9 e T3=T7) e **ABAB** (T1=T7 e T3=T9). Nos dados de Joel até 250 bilhões de ordinais, o único padrão de duplo-duplo foi **ABBA**, com 835 eventos acumulados; o padrão **AABB** só apareceu depois, nos 364 bilhões (ver abaixo).
 
 É conhecido que os terminais 3 e 7 (resíduos não quadráticos módulo 10) tendem a liderar os terminais 1 e 9 (resíduos quadráticos) — o viés de Chebyshev. A corrida mede esse comportamento primo a primo, sem aproximação.
 
@@ -123,7 +123,7 @@ Detalhes da ilha:
 - Depois do triplo 282, nenhum triplo novo até 310 bilhões: 1.620.391.015 ordinais sem triplo.
 - No trecho de 300 a 310 bilhões não houve nenhum duplo-duplo (ABBA/AABB/ABAB = 0) e nenhum quádruplo. Pares simples no trecho: 790.195.
 
-## Fechamento atual: 310 bilhões de ordinais
+## Fechamento: 310 bilhões de ordinais
 
 A corrida parou exatamente no limite combinado, sem processar nenhum primo além dele:
 
@@ -141,7 +141,51 @@ A corrida parou exatamente no limite combinado, sem processar nenhum primo além
 
 O estado final completo está em [`dados/estado-final-310b.json`](dados/estado-final-310b.json) e um resumo em [`dados/resumo-final-310b.json`](dados/resumo-final-310b.json). Os arquivos do fechamento anterior, em 300 bilhões, foram mantidos como histórico.
 
-> **Regra de atualização (decisão de Joel, 15 de dezembro de 2026):** sempre que a corrida achar triplos novos, este repositório é atualizado com a tabela, o estado e o gráfico do trecho novo.
+> **Regra de atualização (decisão de Joel, 15 de dezembro de 2026):** sempre que a corrida achar triplos novos, este repositório é atualizado com a tabela, o estado e o gráfico do trecho novo. Em 16 de dezembro de 2026 Joel mandou publicar também o fechamento em 500 bilhões e o relatório de empates assim mesmo, com as ressalvas registradas, para atualizar depois quando o que falta for encontrado.
+
+## Extensão: 310 a 500 bilhões — sem triplo novo, com surpresa nos duplo-duplos
+
+A pedido de Joel, a corrida seguiu primo a primo depois dos 310 bilhões: fechou **350 bilhões** em 15 de dezembro de 2026 e depois **500 bilhões de ordinais** na madrugada de 16 de dezembro, com relatório a cada 5 bilhões no trecho final (marcos exatos em [`dados/marcos-350-500b.json`](dados/marcos-350-500b.json)). Nenhum triplo novo apareceu: o vazio desde o triplo 282 chegou a **191.620.391.015 ordinais** e segue aberto. A amplitude, que era 40.145 nos 310 bilhões, fechou larga: **123.272**, com miolo (2º ao 4º) de 103.343 — longe do plano onde os triplos nascem.
+
+A surpresa do trecho foi nos duplo-duplos. De 250 a 350 bilhões não houve nenhum. Nos **364 bilhões** apareceram **12 duplo-duplos AABB (T1=T3 e T7=T9)**, padrão inédito na corrida até então: um isolado no ordinal 364.302.472.342 (primo 10.546.387.877.917; T1=T3=91.075.642.422, T7=T9=91.075.593.748) e 11 em cacho entre os ordinais 364.973.401.072 e 364.974.289.514, com os dois pares separados por 47.835 a 48.674. ABAB continua em zero.
+
+## Fechamento atual: 500 bilhões de ordinais
+
+A corrida parou exatamente no limite combinado, sem processar nenhum primo além dele:
+
+| | |
+|---|---|
+| Ordinal final | **500.000.000.000** |
+| Último primo | **14.638.944.639.703** |
+| T3 | **125.000.053.935 (líder, 19.929 à frente do T7)** |
+| T7 | 125.000.034.006 |
+| T1 | 124.999.981.394 |
+| T9 | 124.999.930.663 |
+| Amplitude (maior − menor) | 123.272 |
+| Miolo (2º ao 4º) | 103.343 |
+| Triplos acumulados | **282** |
+| Quádruplos acumulados | **0** |
+
+O estado final completo está em [`dados/estado-final-500b.json`](dados/estado-final-500b.json) e um resumo em [`dados/resumo-final-500b.json`](dados/resumo-final-500b.json). Os arquivos dos fechamentos anteriores, em 300 e 310 bilhões, foram mantidos como histórico.
+
+## Relatório de todos os empates: 0 a 500 bilhões
+
+O relatório completo está em [`dados/relatorio-empates-0-500b.md`](dados/relatorio-empates-0-500b.md). Resumo, com somas conferidas contra os event ties de cada fechamento:
+
+| Categoria | Total 0–500B |
+|---|---:|
+| Pares simples | 28.844.080 |
+| Duplo-duplos | 847 (835 ABBA + 12 AABB; ABAB = 0) |
+| Triplos | 282 (T1=T3=T9 campeão, com 111) |
+| Quádruplos | 0 |
+| **Event ties** | **28.845.209** |
+
+Ressalvas honestas, registradas no relatório e publicadas assim mesmo por decisão de Joel em 16 de dezembro de 2026, para atualizar depois quando o que falta for encontrado:
+
+- A **lista individual dos 50 duplo-duplos ABBA entre 200 e 250 bilhões nunca foi gerada** (o motor daquele trecho rodou com o ledger de eventos desligado). Existe o agregado por padrão — 835 ABBA em 250 bilhões, confirmado por subtração dos checkpoints de 200 e 250 bilhões — e o último evento do trecho (ordinal 247.797.582.170), mas não a lista um a um.
+- A **divisão de pares simples por padrão só existe até 250 bilhões**; depois disso, só o total por trecho (9.129.496 pares de 250 a 500 bilhões, sem repartição por padrão salva).
+
+Este relatório é só da corrida original por ordinais. A corrida das lideranças (0 a 18,3 trilhões em valor) é outra corrida, com repositório próprio, e não entra aqui.
 
 ## Método
 
@@ -165,7 +209,7 @@ Compilação do motor:
 g++ -O3 -march=native -std=c++17 -pthread -o corrida_triplo201 codigo/corrida_triplo201.cpp
 ```
 
-O runner retoma do estado gravado e avança em blocos até o limite de ordinal configurado, registrando cada evento (triplo, quádruplo, duplo-duplo) com ordinal, primo e os quatro contadores. Para reproduzir o trecho publicado, parta do checkpoint de 250 bilhões de ordinais da tabela acima (próximo valor a examinar: 7.139.717.438.958) com limite de ordinal 310.000.000.000 (ou 300.000.000.000 para o fechamento anterior).
+O runner retoma do estado gravado e avança em blocos até o limite de ordinal configurado, registrando cada evento (triplo, quádruplo, duplo-duplo) com ordinal, primo e os quatro contadores. Para reproduzir o trecho publicado, parta do checkpoint de 250 bilhões de ordinais da tabela acima (próximo valor a examinar: 7.139.717.438.958) com limite de ordinal 500.000.000.000 (ou 310.000.000.000 / 300.000.000.000 para os fechamentos anteriores).
 
 ## Conteúdo deste repositório
 
@@ -176,8 +220,12 @@ dados/
   triplos-244-282.csv            os 39 triplos da ilha dos 308 bilhões (mesmas colunas)
   estado-final-300b.json         estado final completo ao fechar 300 bilhões (histórico)
   resumo-final-300b.json         resumo do fechamento em 300 bilhões (histórico)
-  estado-final-310b.json         estado final completo ao fechar 310 bilhões
-  resumo-final-310b.json         resumo do fechamento em 310 bilhões
+  estado-final-310b.json         estado final completo ao fechar 310 bilhões (histórico)
+  resumo-final-310b.json         resumo do fechamento em 310 bilhões (histórico)
+  estado-final-500b.json         estado final completo ao fechar 500 bilhões
+  resumo-final-500b.json         resumo do fechamento em 500 bilhões, com os empates 0–500B e as ressalvas
+  marcos-350-500b.json           marcos exatos a cada 5 bilhões de ordinais, de 355B a 500B
+  relatorio-empates-0-500b.md    relatório de todos os empates, do zero a 500 bilhões de ordinais
 figuras/
   triplos-201-243.svg            gráfico do cacho 201–243
   triplos-244-282.svg            gráfico da ilha 244–282
