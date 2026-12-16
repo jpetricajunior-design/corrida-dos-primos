@@ -2,7 +2,7 @@
 
 **Autor da corrida: Joel Petrica Junior**
 
-Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **500 bilhões de ordinais** — isto é, até o 500.000.000.000º primo. Sem amostragem, sem pular primo.
+Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **600 bilhões de ordinais** — isto é, até o 600.000.000.000º primo. Sem amostragem, sem pular primo.
 
 ![Corrida dos Primos — cortes de 1 bilhão, 0 a 500 bilhões de ordinais](figuras/corrida-cortes-1b-grafico.svg)
 
@@ -191,6 +191,22 @@ As duas lacunas da primeira versão foram **fechadas por recálculo primo a prim
 
 Este relatório é só da corrida original por ordinais. A corrida das lideranças (0 a 18,3 trilhões em valor) é outra corrida, com repositório próprio, e não entra aqui.
 
+## Perna de 500 a 600 bilhões (2026-12-16)
+
+A corrida continuou de 500B a **600 bilhões de ordinais exatos**, primo a primo,
+com corte e relatório a cada 1 bilhão e registro dos 14 tipos de empate por
+padrão. Fechamento: último primo **17.680.139.794.171**; T1=149.999.943.067,
+T3=150.000.027.206, **T7=150.000.058.865 (líder)**, T9=149.999.970.860;
+amplitude 115.798, miolo 84.139. No trecho: 2.165.588 pares simples
+(T1=T9 1.202.691 · T3=T7 943.686 · T3=T9 19.211 · demais padrões 0),
+**nenhum duplo-duplo, nenhum triplo, nenhum quádruplo**. Triplos acumulados
+continuam 282; o deserto desde o triplo 282 chegou a **291.620.391.015
+ordinais**, novo recorde da corrida. Detalhes em
+[`dados/fechamento-600b.md`](dados/fechamento-600b.md), cortes em
+[`dados/cortes-501-600.csv`](dados/cortes-501-600.csv) e relatórios por bilhão
+em [`dados/relatorios-1b-501-600.md`](dados/relatorios-1b-501-600.md).
+
+
 ## Método
 
 - **Peneira segmentada** (somente ímpares, com pré-peneira para os primos pequenos 3, 5, 7, 11, 13), com trabalhadores em paralelo gerando segmentos e uma única linha de execução registrando os primos **em ordem estritamente crescente, um a um** — sem amostragem, sem salto, sem reordenação.
@@ -233,6 +249,11 @@ dados/
   duplo-duplos-abba-200b-250b.csv os 50 duplo-duplos ABBA nº 786–835, um a um (recálculo)
   pares-por-padrao-0-500b.csv    pares simples por padrão: 0–250B, 250B–500B e total 0–500B
   cortes-1b-0-500b.csv           contadores T1/T3/T7/T9 e último primo em cada corte de 1 bilhão, 1B a 500B
+  cortes-501-600.csv             cortes exatos de 1 bilhão, 501B a 600B ordinais
+  relatorios-1b-501-600.md       relatório de cada bilhão da perna 500B-600B
+  eventos-500-600.csv            duplo-duplos/triplos/quádruplo do trecho (nenhum: só cabeçalho)
+  estado-final-600b.json         estado final ao fechar 600 bilhões de ordinais
+  fechamento-600b.md             resumo do fechamento em 600B, empates do trecho e deserto recorde
 figuras/
   corrida-cortes-1b-grafico.svg  gráfico dos cortes de 1 bilhão, 0 a 500 bilhões de ordinais
   triplos-201-243.svg            gráfico do cacho 201–243
@@ -241,6 +262,8 @@ codigo/
   corrida_triplo201.cpp          motor da peneira e da classificação de eventos
   runner_triplo201.py            executor em blocos retomáveis
   motor_cortes.cpp               motor dos cortes de 1 bilhão a partir dos checkpoints de bloco
+  motor_perna.cpp                motor da perna 500B-600B (roda-30, empates por padrão, corte a cada 1B)
+  runner_perna.py                executor retomável da perna 500B-600B
 ```
 
 ## Licença
