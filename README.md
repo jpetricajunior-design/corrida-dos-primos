@@ -318,6 +318,18 @@ variáveis por corte em
 e oásis/drenagens de 100B em
 [`dados/cruzamento-oasis-drenagens-100b.csv`](dados/cruzamento-oasis-drenagens-100b.csv).
 
+## Análise: proporção por magnitude
+
+Quantos primos cada terminal recebeu ao fechar cada magnitude, de
+10 primos a 1 trilhão de ordinais: os quatro contadores colados no
+quarto do total, amplitude absoluta crescendo devagar (2 em 10 primos,
+89.144 em 1 trilhão) e os não quadráticos (T3+T7) ganhando mais que os
+quadráticos (T1+T9) em todas as magnitudes. Empate eterno no limite,
+viés no caminho. Tabela e leitura em
+[`analises/proporcao-por-magnitude.md`](analises/proporcao-por-magnitude.md);
+dados em
+[`dados/proporcao-por-magnitude.csv`](dados/proporcao-por-magnitude.csv).
+
 ## Método
 
 - **Peneira segmentada** (somente ímpares, com pré-peneira para os primos pequenos 3, 5, 7, 11, 13), com trabalhadores em paralelo gerando segmentos e uma única linha de execução registrando os primos **em ordem estritamente crescente, um a um** — sem amostragem, sem salto, sem reordenação.
@@ -389,9 +401,11 @@ dados/
   desvios-janela-600-752b.csv    desvios da média por terminal, corte a corte, 600B a 752B
   cruzamento-variaveis-por-corte.csv variáveis de cruzamento nos 1000 cortes de 1 bilhão
   cruzamento-oasis-drenagens-100b.csv maiores altas e quedas de 100B por terminal
+  proporcao-por-magnitude.csv    contagens por terminal, de 10 primos a 1 trilhão de ordinais
 analises/
   espelho-quadraticos-600-752b.md  o abismo do T1 e a troca de papel dos quadráticos
   cruzamento-equacao.md          cruzamento dos dados, teste fora da amostra e esboço de equação
+  proporcao-por-magnitude.md     empate eterno no limite, viés no caminho, magnitude a magnitude
 figuras/
   corrida-0-1t-grafico.svg       gráfico dos cortes de 1 bilhão, 0 a 1 trilhão de ordinais
   corrida-cortes-1b-grafico.svg  gráfico dos cortes de 1 bilhão, 0 a 500 bilhões de ordinais
