@@ -82,11 +82,11 @@ static void registrar_corte(){
   uint64_t margem=cnt[ord_idx[0]]-cnt[ord_idx[1]];
   double el=chrono::duration<double>(chrono::steady_clock::now()-t_inicio).count();
   // CSV de cortes
-  string csv=outdir+"/cortes-501-600.csv";
+  string csv=outdir+"/cortes-601-700.csv";
   bool novo=access(csv.c_str(),F_OK)!=0;
   FILE* f=fopen(csv.c_str(),"a");
   if(novo) fprintf(f,"corte_bilhoes,ordinal,ultimo_primo,T1,T3,T7,T9,soma_mais_2,fonte\n");
-  fprintf(f,"%llu,%llu,%llu,%llu,%llu,%llu,%llu,%llu,perna 500-600 motor_perna 2026-12-16\n",
+  fprintf(f,"%llu,%llu,%llu,%llu,%llu,%llu,%llu,%llu,perna 600-700 motor_perna 2026-12-17\n",
     (unsigned long long)(ordinal_g/1000000000ULL),(unsigned long long)ordinal_g,
     (unsigned long long)ultimo_g,(unsigned long long)cnt[0],(unsigned long long)cnt[1],
     (unsigned long long)cnt[2],(unsigned long long)cnt[3],
@@ -204,7 +204,7 @@ int main(int argc,char**argv){
   ant_quad=quad;
   TMPL=make_template();
   t_inicio=chrono::steady_clock::now();
-  string evpath=outdir+"/eventos-500-600.csv";
+  string evpath=outdir+"/eventos-600-700.csv";
   bool evnovo=access(evpath.c_str(),F_OK)!=0;
   fev=fopen(evpath.c_str(),"a");
   if(evnovo)fprintf(fev,"tipo,padrao,ordinal,primo,T1,T3,T7,T9\n");

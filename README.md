@@ -2,11 +2,11 @@
 
 **Autor da corrida: Joel Petrica Junior**
 
-Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **600 bilhões de ordinais** — isto é, até o 600.000.000.000º primo. Sem amostragem, sem pular primo.
+Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **1 trilhão de ordinais** — isto é, até o 1.000.000.000.000º primo. Sem amostragem, sem pular primo.
 
-![Corrida dos Primos — cortes de 1 bilhão, 0 a 500 bilhões de ordinais](figuras/corrida-cortes-1b-grafico.svg)
+![Corrida dos Primos — cortes de 1 bilhão, 0 a 1 trilhão de ordinais](figuras/corrida-0-1t-grafico.svg)
 
-Contadores T1/T3/T7/T9 em desvio da média, amplitude e miolo, nos 500 cortes de 1 bilhão de ordinais ([dados/cortes-1b-0-500b.csv](dados/cortes-1b-0-500b.csv)), sem suavização.
+Contadores T1/T3/T7/T9 em desvio da média, amplitude e miolo, nos 1000 cortes de 1 bilhão de ordinais ([dados/cortes-1b-0-1t.csv](dados/cortes-1b-0-1t.csv)), sem suavização. Nos 1000 cortes, T3 liderou 550, T7 liderou 425, T9 liderou 22 e T1 liderou 3; T3 nunca ficou em último.
 
 ![Triplos 244 a 282](figuras/triplos-244-282.svg)
 
@@ -207,6 +207,87 @@ ordinais**, novo recorde da corrida. Detalhes em
 em [`dados/relatorios-1b-501-600.md`](dados/relatorios-1b-501-600.md).
 
 
+## Perna de 600 a 700 bilhões (2026-12-17)
+
+A corrida continuou de 600B a **700 bilhões de ordinais exatos**, primo a primo,
+com corte e relatório a cada 1 bilhão e registro dos 14 tipos de empate por
+padrão. Fechamento: último primo **20.738.669.482.799**; T1=174.999.945.148,
+**T3=175.000.067.870 (líder)**, T7=175.000.028.598, T9=174.999.958.382;
+amplitude 122.722, miolo 83.450. No trecho: 1.358.445 pares simples
+(T1=T9 784.829 · T3=T7 573.616 · demais padrões 0), **nenhum duplo-duplo,
+nenhum triplo, nenhum quádruplo**. Triplos acumulados continuam 282; o deserto
+desde o triplo 282 chegou a **391.620.391.015 ordinais**, novo recorde da
+corrida. Empates acumulados 0–700B: 32.368.113 pares simples, 847
+duplo-duplos, 282 triplos, 0 quádruplos (32.369.242 event ties). Detalhes em
+[`dados/fechamento-700b.md`](dados/fechamento-700b.md), cortes em
+[`dados/cortes-601-700.csv`](dados/cortes-601-700.csv) e relatórios por bilhão
+em [`dados/relatorios-1b-601-700.md`](dados/relatorios-1b-601-700.md).
+
+
+## Perna de 700 a 800 bilhões (2026-12-17)
+
+A corrida continuou de 700B a **800 bilhões de ordinais exatos**, primo a primo,
+com corte e relatório a cada 1 bilhão e registro dos 14 tipos de empate por
+padrão. Fechamento: último primo **23.812.036.414.963**; T1=199.999.930.181,
+T3=199.999.994.852, **T7=200.000.045.304 (líder)**, T9=200.000.029.661;
+amplitude 115.123, miolo 99.480. No trecho: 2.019.946 pares simples
+(T7=T9 781.786 · T3=T7 650.184 · T3=T9 587.976 · demais padrões 0),
+**nenhum duplo-duplo, nenhum triplo, nenhum quádruplo**. Triplos acumulados
+continuam 282; o deserto desde o triplo 282 chegou a **491.620.391.015
+ordinais**, novo recorde da corrida. Empates acumulados 0–800B: 34.388.059
+pares simples, 847 duplo-duplos, 282 triplos, 0 quádruplos (34.389.188
+event ties). Detalhes em [`dados/fechamento-800b.md`](dados/fechamento-800b.md),
+cortes em [`dados/cortes-701-800.csv`](dados/cortes-701-800.csv) e relatórios
+por bilhão em [`dados/relatorios-1b-701-800.md`](dados/relatorios-1b-701-800.md).
+
+## Perna de 800 a 900 bilhões (2026-12-17)
+
+A corrida continuou de 800B a **900 bilhões de ordinais exatos**, primo a primo,
+com corte e relatório a cada 1 bilhão e registro dos 14 tipos de empate por
+padrão. Fechamento: último primo **26.898.370.231.697**; T1=224.999.980.521,
+T3=225.000.022.749, **T7=225.000.030.240 (líder)**, T9=224.999.966.488;
+amplitude 63.752, miolo 56.261. No trecho: 1.880.252 pares simples
+(T3=T7 954.068 · T3=T9 384.710 · T1=T9 296.853 · T7=T9 244.621 · demais
+padrões 0) e **3 duplo-duplos ABBA novos em cacho** perto de 899,27B — os
+primeiros desde os 12 AABB de ~364B (ledger em
+[`dados/eventos-800-900.csv`](dados/eventos-800-900.csv)). Nenhum triplo,
+nenhum quádruplo. Triplos acumulados continuam 282; o deserto desde o triplo
+282 chegou a **591.620.391.015 ordinais**, novo recorde. Empates acumulados
+0–900B: 36.268.311 pares simples, 850 duplo-duplos (838 ABBA + 12 AABB),
+282 triplos, 0 quádruplos (36.269.443 event ties). Detalhes em
+[`dados/fechamento-900b.md`](dados/fechamento-900b.md), cortes em
+[`dados/cortes-801-900.csv`](dados/cortes-801-900.csv) e relatórios por
+bilhão em [`dados/relatorios-1b-801-900.md`](dados/relatorios-1b-801-900.md).
+
+## Perna de 900 bilhões a 1 trilhão (2026-12-17) — o marco
+
+A corrida continuou de 900B a **1.000.000.000.000 ordinais exatos**, primo a
+primo, com corte e relatório a cada 1 bilhão e registro dos 14 tipos de
+empate por padrão. Fechamento: último primo **29.996.224.275.833**;
+T1=249.999.976.990, T3=250.000.009.260, **T7=250.000.051.446 (líder, margem
+de 42.186 sobre o T3)**, T9=249.999.962.302; amplitude 89.144, miolo 46.958.
+No trecho: 3.245.979 pares simples (T1=T9 1.260.465 · T3=T7 1.004.651 ·
+T1=T3 980.863 · demais padrões 0) e **22 duplo-duplos ABBA novos em cacho**
+logo no primeiro bilhão, entre os ordinais 900.351.163.408 e 900.351.890.646
+(ledger em [`dados/eventos-900-1000.csv`](dados/eventos-900-1000.csv)).
+Nenhum triplo, nenhum quádruplo. Triplos acumulados continuam 282; o deserto
+desde o triplo 282 chegou a **691.620.391.015 ordinais**, novo recorde.
+
+**Empates acumulados 0–1T (14 tipos):** 39.514.290 pares simples
+(T1=T9 15.985.024 · T3=T7 12.777.156 · T7=T9 2.874.955 · T1=T3 2.858.908 ·
+T1=T7 2.648.916 · T3=T9 2.369.331), 872 duplo-duplos (860 ABBA + 12 AABB;
+ABAB = 0), 282 triplos (T1=T3=T9 111 · T1=T7=T9 80 · T1=T3=T7 64 ·
+T3=T7=T9 27), 0 quádruplos — 39.515.444 event ties.
+
+A tabela unificada dos 1000 cortes de 1 bilhão, 0 a 1T, com soma conferida
+corte a corte, está em [`dados/cortes-1b-0-1t.csv`](dados/cortes-1b-0-1t.csv)
+e o gráfico do marco em
+[`figuras/corrida-0-1t-grafico.svg`](figuras/corrida-0-1t-grafico.svg).
+Detalhes do fechamento em [`dados/fechamento-1t.md`](dados/fechamento-1t.md),
+cortes em [`dados/cortes-901-1000.csv`](dados/cortes-901-1000.csv) e
+relatórios por bilhão em
+[`dados/relatorios-1b-901-1000.md`](dados/relatorios-1b-901-1000.md).
+
 ## Método
 
 - **Peneira segmentada** (somente ímpares, com pré-peneira para os primos pequenos 3, 5, 7, 11, 13), com trabalhadores em paralelo gerando segmentos e uma única linha de execução registrando os primos **em ordem estritamente crescente, um a um** — sem amostragem, sem salto, sem reordenação.
@@ -254,7 +335,29 @@ dados/
   eventos-500-600.csv            duplo-duplos/triplos/quádruplo do trecho (nenhum: só cabeçalho)
   estado-final-600b.json         estado final ao fechar 600 bilhões de ordinais
   fechamento-600b.md             resumo do fechamento em 600B, empates do trecho e deserto recorde
+  cortes-601-700.csv             cortes exatos de 1 bilhão, 601B a 700B ordinais
+  relatorios-1b-601-700.md       relatório de cada bilhão da perna 600B-700B
+  eventos-600-700.csv            duplo-duplos/triplos/quádruplo do trecho (nenhum: só cabeçalho)
+  estado-final-700b.json         estado final ao fechar 700 bilhões de ordinais
+  fechamento-700b.md             resumo do fechamento em 700B, empates do trecho e acumulados 0-700B
+  cortes-701-800.csv             cortes exatos de 1 bilhão, 701B a 800B ordinais
+  relatorios-1b-701-800.md       relatório de cada bilhão da perna 700B-800B
+  eventos-700-800.csv            duplo-duplos/triplos/quádruplo do trecho (nenhum: só cabeçalho)
+  estado-final-800b.json         estado final ao fechar 800 bilhões de ordinais
+  fechamento-800b.md             resumo do fechamento em 800B, empates do trecho e acumulados 0-800B
+  cortes-801-900.csv             cortes exatos de 1 bilhão, 801B a 900B ordinais
+  relatorios-1b-801-900.md       relatório de cada bilhão da perna 800B-900B
+  eventos-800-900.csv            3 duplo-duplos ABBA do trecho, um a um
+  estado-final-900b.json         estado final ao fechar 900 bilhões de ordinais
+  fechamento-900b.md             resumo do fechamento em 900B, empates do trecho e acumulados 0-900B
+  cortes-901-1000.csv            cortes exatos de 1 bilhão, 901B a 1T ordinais
+  relatorios-1b-901-1000.md      relatório de cada bilhão da perna 900B-1T
+  eventos-900-1000.csv           22 duplo-duplos ABBA do trecho, um a um
+  estado-final-1t.json           estado final ao fechar 1 trilhão de ordinais
+  fechamento-1t.md               resumo do fechamento em 1T, empates do trecho e acumulados 0-1T
+  cortes-1b-0-1t.csv             tabela unificada: 1000 cortes de 1 bilhão, 0 a 1T ordinais
 figuras/
+  corrida-0-1t-grafico.svg       gráfico dos cortes de 1 bilhão, 0 a 1 trilhão de ordinais
   corrida-cortes-1b-grafico.svg  gráfico dos cortes de 1 bilhão, 0 a 500 bilhões de ordinais
   triplos-201-243.svg            gráfico do cacho 201–243
   triplos-244-282.svg            gráfico da ilha 244–282
@@ -262,8 +365,8 @@ codigo/
   corrida_triplo201.cpp          motor da peneira e da classificação de eventos
   runner_triplo201.py            executor em blocos retomáveis
   motor_cortes.cpp               motor dos cortes de 1 bilhão a partir dos checkpoints de bloco
-  motor_perna.cpp                motor da perna 500B-600B (roda-30, empates por padrão, corte a cada 1B)
-  runner_perna.py                executor retomável da perna 500B-600B
+  motor_perna.cpp                motor das pernas 500B-1T (roda-30, empates por padrão, corte a cada 1B)
+  runner_perna.py                executor retomável das pernas 500B-1T
 ```
 
 ## Licença

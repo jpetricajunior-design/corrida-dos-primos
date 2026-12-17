@@ -1,27 +1,27 @@
 #!/usr/bin/env python3
-# Runner perna 500B->600B ordinais. Retomavel do estado.json (ultimo corte).
+# Runner perna 600B->700B ordinais. Retomavel do estado.json (ultimo corte).
 # Antes de retomar, trunca eventos/cortes/relatorios alem do ordinal do estado
 # (evita duplicar evento/corte de bilhao interrompido).
 import json, os, re, subprocess, sys, time
 BASE=os.path.dirname(os.path.abspath(__file__))
 MOTOR=os.path.join(BASE,"motor_perna")
 ESTADO=os.path.join(BASE,"estado.json")
-ALVO=600_000_000_000
-INICIAL=dict(ordinal=500_000_000_000,ultimo_primo=14638944639703,
-  T1=124999981394,T3=125000053935,T7=125000034006,T9=124999930663,
+ALVO=700_000_000_000
+INICIAL=dict(ordinal=600_000_000_000,ultimo_primo=17680139794171,
+  T1=149999943067,T3=150000027206,T7=150000058865,T9=149999970860,
   ultimo_triplo_ordinal=308379608985,
   trecho_pares=[0]*6,trecho_dd=dict(abba=0,aabb=0,abab=0),
   trecho_triplos_padrao=[0]*4,trecho_quadruplos=0)
 def truncar(e):
     ord_e=e["ordinal"]
     # eventos: manter ordinal<=ord_e
-    p=os.path.join(BASE,"eventos-500-600.csv")
+    p=os.path.join(BASE,"eventos-600-700.csv")
     if os.path.exists(p):
         linhas=open(p).read().splitlines()
         keep=[linhas[0]]+[l for l in linhas[1:] if l and int(l.split(",")[2])<=ord_e]
         open(p,"w").write("\n".join(keep)+"\n")
     # cortes: manter ordinal<=ord_e
-    p=os.path.join(BASE,"cortes-501-600.csv")
+    p=os.path.join(BASE,"cortes-601-700.csv")
     if os.path.exists(p):
         linhas=open(p).read().splitlines()
         keep=[linhas[0]]+[l for l in linhas[1:] if l and int(l.split(",")[1])<=ord_e]
