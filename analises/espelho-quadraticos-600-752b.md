@@ -110,6 +110,43 @@ quádruplo: 0. Detalhes em
 [`dados/fechamento-1t.md`](../dados/fechamento-1t.md) e no gráfico
 [`figuras/corrida-0-1t-grafico.svg`](../figuras/corrida-0-1t-grafico.svg).
 
+## O viés em percentual — e a pergunta aberta
+
+Na janela do abismo (600B → 752B, 152 bilhões de primos, 38 bilhões
+esperados por terminal se a divisão fosse exatamente 25% para cada um), a
+fatia de cada terminal foi:
+
+| Terminal | Primos na janela | Fatia |
+|---|---:|---:|
+| T9 | 38.000.051.646 | **25,000034%** |
+| T3 | 38.000.033.073 | 25,000022% |
+| T7 | 37.999.983.549 | 24,999989% |
+| T1 | 37.999.931.732 | **24,999955%** |
+
+E no fechamento de 1 trilhão de ordinais, a fatia acumulada de cada um
+ficou assim: T7 25,000005%, T3 25,000001%, T1 24,999998% e T9 24,999996%.
+
+Em percentual, é poeira: o desvio de cada terminal em relação aos 25% é
+da ordem de milionésimos. Em contagem, é abismo: o fundo do T1, −125.200
+em 752B, é o desvio mais negativo de qualquer terminal em qualquer corte
+desta corrida registrada, primo a primo, sem pular. É por isso que só
+quem corre primo a primo vê: o total percentual nem percebe o caminho.
+
+Não afirmamos recorde nenhum. Não encontramos, publicado, um recorte
+equivalente — corrida acumulada T1/T3/T7/T9 até 1 trilhão de ordinais,
+com cortes e empates registrados primo a primo — para comparar. Se o
+fundo de −125.200 é o maior viés já registrado nesse sentido, ou se
+alguém já mediu maior, não sabemos.
+
+**Pergunta aberta, a quem quiser contestar:** os dados estão aqui para
+conferir — [`dados/cortes-1b-0-1t.csv`](../dados/cortes-1b-0-1t.csv)
+(1000 cortes exatos de 1 bilhão) e
+[`dados/desvios-janela-600-752b.csv`](../dados/desvios-janela-600-752b.csv)
+(desvios da janela, corte a corte). Se você conhece um recorte publicado
+comparável, um fundo mais profundo, ou uma explicação para o espelho
+entre os quadráticos nesta janela, abra uma issue ou conteste com número:
+a corrida foi registrada para ser conferida, não para ser acreditada.
+
 ## Como conferir
 
 1. Abra [`dados/cortes-1b-0-1t.csv`](../dados/cortes-1b-0-1t.csv): cada
