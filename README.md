@@ -2,6 +2,8 @@
 
 **Autor da corrida: Joel Petrica Junior**
 
+*English abstract: [ABSTRACT-EN.md](ABSTRACT-EN.md) · How to cite: [CITATION.cff](CITATION.cff)*
+
 Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **1 trilhão de ordinais** — isto é, até o 1.000.000.000.000º primo. Sem amostragem, sem pular primo.
 
 ![Corrida dos Primos — cortes de 1 bilhão, 0 a 1 trilhão de ordinais](figuras/corrida-0-1t-grafico.svg)

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Corrida dos Primos — exact last-digit prime counts to one trillion ordinals"
+abstract: >-
+  Prime-by-prime cumulative counters (T1, T3, T7, T9) for the last digit of
+  each prime, from the first prime to the 1,000,000,000,000th prime, with
+  every tie of all 14 types, tie deserts, exact 1-billion-ordinal cuts,
+  event ledgers and counting engines. No quadruple tie (gap zero) occurs
+  up to one trillion ordinals; 282 triples and 872 double-doubles recorded.
+type: dataset
+authors:
+  - family-names: "Petrica Junior"
+    given-names: "Joel"
+keywords:
+  - prime number race
+  - Chebyshev bias
+  - last digit of primes
+  - residue classes modulo 10
+  - exact enumeration
+repository-code: "https://github.com/jpetricajunior-design/corrida-dos-primos"
+date-released: "2026-12-17"
+version: "1T-ordinals"
