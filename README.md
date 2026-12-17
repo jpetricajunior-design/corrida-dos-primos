@@ -302,6 +302,22 @@ prevê, em
 desvios da janela corte a corte em
 [`dados/desvios-janela-600-752b.csv`](dados/desvios-janela-600-752b.csv).
 
+## Análise: cruzamento dos dados e esboço de equação
+
+Cruzando os 1000 cortes, os eventos e as ilhas de triplos, o desenho que
+antecede o triplo campeão é real e medido — T7 fora do miolo, trio
+T1/T3/T9 apertando, T1 (o termômetro) subindo — mas ele não prevê: em
+574B o desenho estava completo e mais apertado que na véspera do triplo
+201, e nenhum triplo saiu nos 426B seguintes. São só 4 episódios
+independentes de triplo em 1 trilhão, então o que os dados sustentam hoje
+é uma taxa de risco, não uma equação de previsão. Estudo completo, com
+teste fora da amostra, em
+[`analises/cruzamento-equacao.md`](analises/cruzamento-equacao.md);
+variáveis por corte em
+[`dados/cruzamento-variaveis-por-corte.csv`](dados/cruzamento-variaveis-por-corte.csv)
+e oásis/drenagens de 100B em
+[`dados/cruzamento-oasis-drenagens-100b.csv`](dados/cruzamento-oasis-drenagens-100b.csv).
+
 ## Método
 
 - **Peneira segmentada** (somente ímpares, com pré-peneira para os primos pequenos 3, 5, 7, 11, 13), com trabalhadores em paralelo gerando segmentos e uma única linha de execução registrando os primos **em ordem estritamente crescente, um a um** — sem amostragem, sem salto, sem reordenação.
@@ -371,8 +387,11 @@ dados/
   fechamento-1t.md               resumo do fechamento em 1T, empates do trecho e acumulados 0-1T
   cortes-1b-0-1t.csv             tabela unificada: 1000 cortes de 1 bilhão, 0 a 1T ordinais
   desvios-janela-600-752b.csv    desvios da média por terminal, corte a corte, 600B a 752B
+  cruzamento-variaveis-por-corte.csv variáveis de cruzamento nos 1000 cortes de 1 bilhão
+  cruzamento-oasis-drenagens-100b.csv maiores altas e quedas de 100B por terminal
 analises/
   espelho-quadraticos-600-752b.md  o abismo do T1 e a troca de papel dos quadráticos
+  cruzamento-equacao.md          cruzamento dos dados, teste fora da amostra e esboço de equação
 figuras/
   corrida-0-1t-grafico.svg       gráfico dos cortes de 1 bilhão, 0 a 1 trilhão de ordinais
   corrida-cortes-1b-grafico.svg  gráfico dos cortes de 1 bilhão, 0 a 500 bilhões de ordinais

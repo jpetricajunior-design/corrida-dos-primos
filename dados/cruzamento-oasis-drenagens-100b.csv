@@ -1,0 +1,9 @@
+terminal,tipo,janela_bilhoes,variacao_desvio,ganhou_mais,ganhou_menos
+T1,maior_alta,823-923,81316,T1,T9
+T1,maior_queda,674-774,-82563,T9,T1
+T3,maior_alta,588-688,104004,T3,T7
+T3,maior_queda,714-814,-105678,T7,T3
+T7,maior_alta,880-980,92797,T7,T9
+T7,maior_queda,264-364,-104280,T1,T7
+T9,maior_alta,684-784,111858,T9,T3
+T9,maior_queda,841-941,-87077,T1,T9
