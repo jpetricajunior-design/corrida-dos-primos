@@ -329,6 +329,9 @@ viés no caminho. Tabela e leitura em
 [`analises/proporcao-por-magnitude.md`](analises/proporcao-por-magnitude.md);
 dados em
 [`dados/proporcao-por-magnitude.csv`](dados/proporcao-por-magnitude.csv).
+O mesmo texto traz a proporção do deserto dos triplos e os desertos
+dos duplo-duplos: maior fechado de 534.291.465.316 ordinais, aberto de
+99.648.109.354, soma dos dois de 633.939.574.670 — corrida de desertos.
 
 ## Método
 

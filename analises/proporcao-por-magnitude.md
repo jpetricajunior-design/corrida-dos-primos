@@ -77,3 +77,32 @@ Leitura dele, e os números concordam: **a corrida é deserto, ilha é
 exceção.** 282 instantes de triplo contra centenas de bilhões de
 ordinais de espera. Quem só olha o fechamento vê empate; quem corre
 primo a primo vê o tamanho do deserto entre uma ilha e outra.
+
+## Os desertos dos duplo-duplos
+
+O mesmo desenho aparece um degrau abaixo na hierarquia. Em 1 trilhão
+de ordinais saíram **872 duplo-duplos** (ABBA 860, AABB 12, ABAB 0) —
+e entre um e outro, espera. O maior deserto fechado foi de
+**534.291.465.316 ordinais**: do último AABB, no ordinal
+364.974.289.514, até o primeiro ABBA dos 899 bilhões, no ordinal
+899.265.754.830. Mais de meio trilhão sem um único duplo-duplo.
+
+O deserto aberto agora é de **99.648.109.354 ordinais**: do último
+duplo-duplo, no ordinal 900.351.890.646, até o fechamento de
+1 trilhão. Somando os dois — o maior fechado e o aberto — são
+**633.939.574.670 ordinais** de espera em só dois intervalos.
+
+E somando todos os desertos fechados entre os 872 eventos, são
+**900.351.890.642 ordinais** em 871 intervalos, média de
+~1.033.699.071 ordinais por intervalo. A soma fecha por telescópio
+(último evento menos o primeiro), então vale exata mesmo com a lacuna
+declarada: 108 duplo-duplos entre 125 e 200 bilhões de ordinais não
+têm ledger um a um nos arquivos locais desta medição — só o acumulado
+é conhecido (nenhum entre 180 e 200 bilhões). O recorde fechado vale
+mesmo com a lacuna: o maior buraco possível nesse trecho é bem menor
+que 534 bilhões.
+
+Leitura dele, de novo: **corrida de desertos.** Triplo ou duplo-duplo,
+o evento é instante e a espera é a corrida. Quem só olha o fechamento
+vê empate; quem corre primo a primo vê o tamanho do deserto entre um
+evento e outro.
