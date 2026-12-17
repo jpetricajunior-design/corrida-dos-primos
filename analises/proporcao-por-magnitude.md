@@ -106,3 +106,35 @@ Leitura dele, de novo: **corrida de desertos.** Triplo ou duplo-duplo,
 o evento é instante e a espera é a corrida. Quem só olha o fechamento
 vê empate; quem corre primo a primo vê o tamanho do deserto entre um
 evento e outro.
+
+## Os desertos dos pares simples
+
+Um degrau abaixo dos duplo-duplos, o mesmo desenho — só que a espera
+encolhe. Em 1 trilhão de ordinais saíram **39.514.290 pares simples**,
+mas eles não vêm espalhados: vêm em cacho quando dois contadores estão
+colados, e somem quando os quatro soltam as mãos.
+
+No trecho com relatório por bilhão (500B–1T), o maior deserto fechado
+foi de **43.082.464.967 ordinais**: do último par simples no ordinal
+641.548.565.518 (T1=T9) até o próximo, no ordinal 684.631.030.485
+(T1=T9 de novo). No meio, 42 bilhões seguidos sem um único par simples
+(cortes 643B–684B zerados nos relatórios por bilhão).
+
+O deserto aberto agora é de **2.333.926.019 ordinais**: o último par
+simples foi no ordinal 997.666.073.981 (T1=T9, primo
+29.923.800.263.869) e os dois bilhões finais (999B e 1T) fecharam sem
+nenhum par. Somando o maior fechado medido e o aberto:
+**45.416.390.986 ordinais** de espera em só dois intervalos.
+
+Medição: os três bilhões de fronteira (641B–642B, 684B–685B e
+997B–998B) foram recalculados primo a primo em 2026-12-17 a partir dos
+cortes salvos, reproduzindo exatos contadores, último primo e pares de
+cada bilhão (25.055, 47.686 e 120.908). Lacuna declarada: de 0 a 500B
+não há relatório de pares por bilhão nos arquivos — só totais por
+trecho — então o maior deserto fechado acima é o do trecho 500B–1T,
+não uma afirmação sobre a corrida inteira.
+
+Leitura dele, de novo: **corrida de desertos**, em todos os degraus da
+hierarquia. Triplo espera centenas de bilhões, duplo-duplo espera
+dezenas a centenas de bilhões, par simples espera bilhões — mas todos
+esperam. O evento é instante; a espera é a corrida.

@@ -332,6 +332,10 @@ dados em
 O mesmo texto traz a proporção do deserto dos triplos e os desertos
 dos duplo-duplos: maior fechado de 534.291.465.316 ordinais, aberto de
 99.648.109.354, soma dos dois de 633.939.574.670 — corrida de desertos.
+E os desertos dos pares simples (39.514.290 em 1T): no trecho com
+relatório por bilhão (500B–1T), maior fechado de 43.082.464.967
+ordinais, aberto de 2.333.926.019, soma dos dois de 45.416.390.986 —
+com a lacuna declarada de 0–500B sem pares por bilhão salvo.
 
 ## Método
 
