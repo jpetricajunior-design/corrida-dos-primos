@@ -288,6 +288,20 @@ cortes em [`dados/cortes-901-1000.csv`](dados/cortes-901-1000.csv) e
 relatórios por bilhão em
 [`dados/relatorios-1b-901-1000.md`](dados/relatorios-1b-901-1000.md).
 
+## Análise: o espelho dos quadráticos (600B–752B)
+
+No trecho final da corrida, três terminais brigaram em cima e o T1 ficou
+isolado num abismo (fundo de −125.200 de desvio em 752B, o mais negativo
+da corrida), enquanto o T9 — o outro quadrático — subia para o grupo de
+cima. Na janela 600B→752B, T9 ganhou +51.646 de desvio e T1 perdeu
+−68.268: os quadráticos trocaram de papel, e quem isolou foi o terminal
+errado para o triplo campeão (T1=T3=T9 com T7 escapado). Análise completa,
+com tabela da janela e o que a teoria de Rubinstein–Sarnak prevê ou não
+prevê, em
+[`analises/espelho-quadraticos-600-752b.md`](analises/espelho-quadraticos-600-752b.md);
+desvios da janela corte a corte em
+[`dados/desvios-janela-600-752b.csv`](dados/desvios-janela-600-752b.csv).
+
 ## Método
 
 - **Peneira segmentada** (somente ímpares, com pré-peneira para os primos pequenos 3, 5, 7, 11, 13), com trabalhadores em paralelo gerando segmentos e uma única linha de execução registrando os primos **em ordem estritamente crescente, um a um** — sem amostragem, sem salto, sem reordenação.
@@ -356,6 +370,9 @@ dados/
   estado-final-1t.json           estado final ao fechar 1 trilhão de ordinais
   fechamento-1t.md               resumo do fechamento em 1T, empates do trecho e acumulados 0-1T
   cortes-1b-0-1t.csv             tabela unificada: 1000 cortes de 1 bilhão, 0 a 1T ordinais
+  desvios-janela-600-752b.csv    desvios da média por terminal, corte a corte, 600B a 752B
+analises/
+  espelho-quadraticos-600-752b.md  o abismo do T1 e a troca de papel dos quadráticos
 figuras/
   corrida-0-1t-grafico.svg       gráfico dos cortes de 1 bilhão, 0 a 1 trilhão de ordinais
   corrida-cortes-1b-grafico.svg  gráfico dos cortes de 1 bilhão, 0 a 500 bilhões de ordinais
