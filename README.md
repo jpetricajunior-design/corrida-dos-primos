@@ -4,7 +4,7 @@
 
 *English abstract: [ABSTRACT-EN.md](ABSTRACT-EN.md) · How to cite: [CITATION.cff](CITATION.cff)*
 
-Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **1,1 trilhão de ordinais** — isto é, até o 1.100.000.000.000º primo. Sem amostragem, sem pular primo.
+Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **2 trilhões de ordinais** — isto é, até o 2.000.000.000.000º primo. Sem amostragem, sem pular primo.
 
 ![Corrida dos Primos — cortes de 1 bilhão, 0 a 1 trilhão de ordinais](figuras/corrida-0-1t-grafico.svg)
 
@@ -325,6 +325,113 @@ cortes em [`dados/cortes-1001-1100.csv`](dados/cortes-1001-1100.csv) e
 relatórios por bilhão em
 [`dados/relatorios-1b-1001-1100.md`](dados/relatorios-1b-1001-1100.md).
 
+## Pernas de 1,1T a 1,5T (2026-12-18) — rumo à marca, sem triplo novo
+
+A corrida seguiu em pernas de 100 bilhões de ordinais, primo a primo, com
+corte e relatório a cada 1 bilhão e registro dos 14 tipos de empate por
+padrão, até a marca de 1,5 trilhão apontada por Joel. Nenhum triplo novo
+em nenhuma das quatro pernas; o quádruplo continua em 0.
+
+- **1,1T→1,2T:** último primo **36.222.082.559.783**; **T7=300.000.063.723
+  (líder, margem de 16.899 sobre o T3)**, T3=300.000.046.824,
+  T1=299.999.958.649, T9=299.999.930.802; amplitude 132.921, miolo
+  116.022. No trecho: 1.208.273 pares simples, nenhum duplo-duplo.
+  Deserto de triplos aberto: 146.299.593.036 ordinais.
+- **1,2T→1,3T:** último primo **39.348.342.235.927**; **T7=325.000.072.201
+  (líder, margem de 33.069)**, T3=325.000.039.132, T1=324.999.963.223,
+  T9=324.999.925.442; amplitude 146.759, miolo 113.690. No trecho:
+  1.595.073 pares simples (todos T1=T9), nenhum duplo-duplo. Deserto de
+  triplos aberto: 246.299.593.036 ordinais.
+- **1,3T→1,4T:** último primo **42.482.567.965.289**; **T7=350.000.112.801
+  (líder, margem de 89.416)**, T3=350.000.023.385, T9=349.999.939.811,
+  T1=349.999.924.001; amplitude 188.800, miolo 99.384. No trecho:
+  3.833.665 pares simples e **16 duplo-duplos ABBA novos em cacho** perto
+  de 1.377,18B — o deserto dos duplo-duplos fechou em **476.830.640.324
+  ordinais** (ledger em [`dados/eventos-1300-1400.csv`](dados/eventos-1300-1400.csv)).
+  Deserto de triplos aberto: 346.299.593.036 ordinais.
+- **1,4T→1,5T:** último primo **45.624.190.113.149**; **T7=375.000.126.803
+  (líder, margem de 91.313)**, T3=375.000.035.490, T1=374.999.958.195,
+  T9=374.999.879.510; amplitude 247.293, miolo 155.980. No trecho:
+  704.918 pares simples, nenhum duplo-duplo. A marca de 1,5 trilhão de
+  Joel fechou sem triplo nem quádruplo; deserto de triplos aberto de
+  **446.299.593.036 ordinais**.
+
+**Empates acumulados 0–1,5T (14 tipos):** 51.069.539 pares simples
+(T1=T9 21.153.549 · T3=T7 16.817.569 · T1=T7 4.212.918 · T1=T3
+3.503.447 · T7=T9 2.874.955 · T3=T9 2.507.101), 888 duplo-duplos
+(876 ABBA + 12 AABB; ABAB = 0), 291 triplos, 0 quádruplos — 51.070.718
+event ties. Detalhes em [`dados/fechamento-1200b.md`](dados/fechamento-1200b.md),
+[`dados/fechamento-1300b.md`](dados/fechamento-1300b.md),
+[`dados/fechamento-1400b.md`](dados/fechamento-1400b.md) e
+[`dados/fechamento-1500b.md`](dados/fechamento-1500b.md), com cortes,
+eventos, relatórios por bilhão e estados finais de cada perna em `dados/`.
+
+## Pernas de 1,5T a 2 trilhões (2026-12-18) — o marco
+
+Depois de descansar, Joel mandou rumo aos 2 trilhões: cinco pernas de
+100 bilhões de ordinais, primo a primo, com corte e relatório a cada
+1 bilhão e registro dos 14 tipos de empate por padrão. Nenhum triplo
+novo; o quádruplo continua em 0. O deserto de triplos aberto **bateu o
+recorde fechado de 723.193.137.778 ordinais** e segue contando.
+
+- **1,5T→1,6T:** último primo **48.772.705.582.613**; **T7=400.000.094.355
+  (líder, margem de 10.014)**, T3=400.000.084.341, T1=399.999.926.597,
+  T9=399.999.894.705; amplitude 199.650, miolo 189.636. No trecho:
+  2.047.641 pares simples e **4 duplo-duplos ABBA novos** em cacho perto
+  de 1.570,21B.
+- **1,6T→1,7T:** último primo **51.927.692.163.857**; **T7=425.000.070.789
+  (líder por só 483 sobre o T3)**, T3=425.000.070.306, T9=424.999.936.885,
+  T1=424.999.922.018; amplitude 148.771, miolo 148.288. No trecho:
+  3.531.813 pares simples e **7 duplo-duplos ABBA novos** (5 em cacho em
+  1.647,36B e 2 em 1.686,84B; último no ordinal 1.686.838.571.166).
+- **1,7T→1,8T:** último primo **55.088.764.206.233**; **T3=450.000.064.484
+  (líder, margem de 20.120)**, T7=450.000.044.364, T1=449.999.988.156,
+  T9=449.999.902.994; amplitude 161.490, miolo 141.370. No trecho:
+  1.346.726 pares simples, nenhum duplo-duplo.
+- **1,8T→1,9T:** último primo **58.255.582.281.469**; **T3=475.000.091.126
+  (líder, margem de 53.430)**, T7=475.000.037.696, T1=474.999.986.447,
+  T9=474.999.884.729; amplitude 206.397, miolo 152.967. No trecho:
+  1.052.415 pares simples (todos T3=T7), nenhum duplo-duplo.
+- **1,9T→2T:** fechamento do marco, abaixo.
+
+## Fechamento: 2 trilhões de ordinais
+
+A corrida parou exatamente no limite combinado, sem processar nenhum
+primo além dele:
+
+| | |
+|---|---|
+| Ordinal final | **2.000.000.000.000** |
+| Último primo | **61.427.839.512.211** |
+| T7 | **500.000.063.742 (líder, margem de 36.352 sobre o T3)** |
+| T3 | 500.000.027.390 |
+| T1 | 499.999.981.684 |
+| T9 | 499.999.927.182 |
+| Ordem | T7 > T3 > T1 > T9 |
+| Amplitude (1º−4º) | 136.560 |
+| Miolo (2º−4º) | 100.208 |
+| Triplos acumulados | **291** |
+| Quádruplos acumulados | **0** |
+
+No trecho final (1,9T–2T): 1.453.162 pares simples (T3=T7 1.312.691 ·
+T1=T3 116.557 · T1=T7 23.914 · demais padrões 0), nenhum duplo-duplo,
+nenhum triplo, nenhum quádruplo. Nos 100 cortes da perna, T7 liderou 75
+e T3 liderou 25; T9 ficou em último nos 100.
+
+**Empates acumulados 0–2T (14 tipos):** 60.501.296 pares simples
+(T1=T9 23.703.577 · T3=T7 23.418.230 · T1=T7 4.377.429 · T1=T3
+3.620.004 · T7=T9 2.874.955 · T3=T9 2.507.101), 899 duplo-duplos
+(887 ABBA + 12 AABB; ABAB = 0), 291 triplos (T1=T3=T9 111 · T1=T7=T9
+80 · T1=T3=T7 73 · T3=T7=T9 27), 0 quádruplos — 60.502.486 event ties.
+
+**Desertos abertos em 2T:** triplos, **946.299.593.036 ordinais** desde
+o triplo 291 (ordinal 1.053.700.406.964) — novo recorde da corrida, em
+aberto; duplo-duplos, 313.161.428.834 ordinais desde o ordinal
+1.686.838.571.166. Detalhes em
+[`dados/fechamento-2000b.md`](dados/fechamento-2000b.md), cortes em
+[`dados/cortes-1901-2000.csv`](dados/cortes-1901-2000.csv) e relatórios
+por bilhão em [`dados/relatorios-1b-1901-2000.md`](dados/relatorios-1b-1901-2000.md).
+
 ## Análise: o espelho dos quadráticos (600B–752B)
 
 No trecho final da corrida, três terminais brigaram em cima e o T1 ficou
@@ -456,6 +563,51 @@ dados/
   eventos-1000-1100.csv          9 triplos do trecho, um a um (nenhum duplo-duplo)
   estado-final-1100b.json        estado final ao fechar 1,1 trilhão de ordinais
   fechamento-1100b.md            resumo do fechamento em 1,1T, triplos 283-291 e acumulados 0-1,1T
+  cortes-1101-1200.csv           cortes exatos de 1 bilhão, 1101B a 1,2T ordinais
+  relatorios-1b-1101-1200.md     relatório de cada bilhão da perna 1,1T-1,2T
+  eventos-1100-1200.csv          duplo-duplos/triplos/quádruplo do trecho (nenhum: só cabeçalho)
+  estado-final-1200b.json        estado final ao fechar 1,2 trilhão de ordinais
+  fechamento-1200b.md            resumo do fechamento em 1,2T e acumulados 0-1,2T
+  cortes-1201-1300.csv           cortes exatos de 1 bilhão, 1201B a 1,3T ordinais
+  relatorios-1b-1201-1300.md     relatório de cada bilhão da perna 1,2T-1,3T
+  eventos-1200-1300.csv          duplo-duplos/triplos/quádruplo do trecho (nenhum: só cabeçalho)
+  estado-final-1300b.json        estado final ao fechar 1,3 trilhão de ordinais
+  fechamento-1300b.md            resumo do fechamento em 1,3T e acumulados 0-1,3T
+  cortes-1301-1400.csv           cortes exatos de 1 bilhão, 1301B a 1,4T ordinais
+  relatorios-1b-1301-1400.md     relatório de cada bilhão da perna 1,3T-1,4T
+  eventos-1300-1400.csv          16 duplo-duplos ABBA do trecho, um a um
+  estado-final-1400b.json        estado final ao fechar 1,4 trilhão de ordinais
+  fechamento-1400b.md            resumo do fechamento em 1,4T e acumulados 0-1,4T
+  cortes-1401-1500.csv           cortes exatos de 1 bilhão, 1401B a 1,5T ordinais
+  relatorios-1b-1401-1500.md     relatório de cada bilhão da perna 1,4T-1,5T
+  eventos-1400-1500.csv          duplo-duplos/triplos/quádruplo do trecho (nenhum: só cabeçalho)
+  estado-final-1500b.json        estado final ao fechar 1,5 trilhão de ordinais
+  fechamento-1500b.md            resumo do fechamento em 1,5T e acumulados 0-1,5T
+  cortes-1501-1600.csv           cortes exatos de 1 bilhão, 1501B a 1,6T ordinais
+  relatorios-1b-1501-1600.md     relatório de cada bilhão da perna 1,5T-1,6T
+  eventos-1500-1600.csv          4 duplo-duplos ABBA do trecho, um a um
+  estado-final-1600b.json        estado final ao fechar 1,6 trilhão de ordinais
+  fechamento-1600b.md            resumo do fechamento em 1,6T e acumulados 0-1,6T
+  cortes-1601-1700.csv           cortes exatos de 1 bilhão, 1601B a 1,7T ordinais
+  relatorios-1b-1601-1700.md     relatório de cada bilhão da perna 1,6T-1,7T
+  eventos-1600-1700.csv          7 duplo-duplos ABBA do trecho, um a um
+  estado-final-1700b.json        estado final ao fechar 1,7 trilhão de ordinais
+  fechamento-1700b.md            resumo do fechamento em 1,7T e acumulados 0-1,7T
+  cortes-1701-1800.csv           cortes exatos de 1 bilhão, 1701B a 1,8T ordinais
+  relatorios-1b-1701-1800.md     relatório de cada bilhão da perna 1,7T-1,8T
+  eventos-1700-1800.csv          duplo-duplos/triplos/quádruplo do trecho (nenhum: só cabeçalho)
+  estado-final-1800b.json        estado final ao fechar 1,8 trilhão de ordinais
+  fechamento-1800b.md            resumo do fechamento em 1,8T e acumulados 0-1,8T
+  cortes-1801-1900.csv           cortes exatos de 1 bilhão, 1801B a 1,9T ordinais
+  relatorios-1b-1801-1900.md     relatório de cada bilhão da perna 1,8T-1,9T
+  eventos-1800-1900.csv          duplo-duplos/triplos/quádruplo do trecho (nenhum: só cabeçalho)
+  estado-final-1900b.json        estado final ao fechar 1,9 trilhão de ordinais
+  fechamento-1900b.md            resumo do fechamento em 1,9T e acumulados 0-1,9T
+  cortes-1901-2000.csv           cortes exatos de 1 bilhão, 1901B a 2T ordinais
+  relatorios-1b-1901-2000.md     relatório de cada bilhão da perna 1,9T-2T
+  eventos-1900-2000.csv          duplo-duplos/triplos/quádruplo do trecho (nenhum: só cabeçalho)
+  estado-final-2000b.json        estado final ao fechar 2 trilhões de ordinais
+  fechamento-2000b.md            resumo do fechamento em 2T, deserto recorde aberto e acumulados 0-2T
 analises/
   espelho-quadraticos-600-752b.md  o abismo do T1 e a troca de papel dos quadráticos
   cruzamento-equacao.md          cruzamento dos dados, teste fora da amostra e esboço de equação

@@ -1,0 +1,13 @@
+{
+ "ordinal": 1300000000000,
+ "ultimo_primo": 39348342235927,
+ "proximo_inicio_valor": 39348342235928,
+ "T1": 324999963223, "T3": 325000039132, "T7": 325000072201, "T9": 324999925442,
+ "alvo_ordinal": 1300000000000,
+ "ultimo_triplo_ordinal": 1053700406964,
+ "trecho_pares": [0,0,1595073,0,0,0],
+ "trecho_dd": {"abba": 0, "aabb": 0, "abab": 0},
+ "trecho_triplos_padrao": [0,0,0,0],
+ "trecho_quadruplos": 0,
+ "trecho_event_ties": 1595073
+}
