@@ -130,3 +130,39 @@ marca o triplo ou o quádruplo com o que existe hoje está inventando — e
 inventar, aqui, a gente não faz. A caça continua sendo o instrumento: é
 correndo, sem pular primo, que o próximo episódio aparece e a equação ganha
 o dado que falta.
+
+## Adendo (18/12/2026): o positivo fora da amostra chegou
+
+Na perna de 1T a 1,1 trilhão, o deserto recorde fechou em
+**723.193.137.778 ordinais** e vieram 9 triplos novos (283–291) — o
+dado que faltava no item 2 acima. Mas vieram no desenho **girado**:
+todos **T1=T3=T7 com o T9 atrás** (61.283 a 100.354), em dois cachos
+(283–286 perto de 1.031,57B; 287–291 perto de 1.053,70B). Quem ficou
+fora do miolo foi o T9, não o T7.
+
+O antecedente medido nos cortes de 1 bilhão é o mesmo desenho com os
+papéis trocados: o espalhamento do trio T1/T3/T7 apertou de 48.732 no
+corte de 1020B para 9.709 em 1031B, com o T9 atrás do trio por
+58.107 — e o triplo 283 saiu em 1031,57B. No segundo cacho,
+espalhamento de 12.019 em 1053B, T9 atrás por 95.637, triplos em
+1053,70B. Trio apertando com o quarto fora: a descrição se sustenta
+também no padrão girado.
+
+O que isso muda e o que não muda:
+
+- **Muda:** agora há 5 episódios independentes (separando por buracos
+  maiores que 1 bilhão) e um positivo fora da amostra. O padrão
+  campeão continua T1=T3=T9 (111 de 291), mas T1=T3=T7 subiu para 73.
+- **Não muda o veredito:** nenhuma regra testada acima previa este
+  episódio — as regras olhavam o trio T1/T3/T9 com o T7 fora, e o
+  episódio veio pelo outro lado. Alargar a regra para "qualquer trio
+  apertado com o quarto fora" depois de ver o evento é ajustar no
+  dado que se quer prever. A taxa de risco ganha um episódio; a
+  equação de previsão continua sem existir.
+- O falso alarme de 574B continua de pé: desenho completo sem triplo
+  nos 426B seguintes. Desenho necessário, não suficiente — agora com
+  um positivo e um negativo fora da amostra para mostrar os dois lados.
+
+Detalhes da perna em
+[`dados/fechamento-1100b.md`](../dados/fechamento-1100b.md) e
+[`dados/triplos-283-291.csv`](../dados/triplos-283-291.csv).

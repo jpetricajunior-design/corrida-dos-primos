@@ -56,7 +56,8 @@ não aparece nesta tabela de magnitudes: ela mora no caminho entre os
 cortes, não nos fechamentos.
 
 É esse desenho que alimenta o triplo campeão da corrida,
-**T1=T3=T9 com o T7 escapado, 111 das 282 vezes**: o terminal que mais
+**T1=T3=T9 com o T7 escapado, 111 das 291 vezes** (contagem até
+1,1 trilhão; ver a atualização do deserto abaixo): o terminal que mais
 escapa é o T7, e os outros três se encontram no miolo. A tabela mostra
 o destino (empate); a corrida mostra o caminho (viés, ilhas, desertos).
 
@@ -73,6 +74,17 @@ começo, o deserto até 1 trilhão seria de **999.999.999.718 ordinais** —
 praticamente a corrida inteira esperando. É quase o que aconteceu, só
 que as ilhas ficaram nos primeiros 308 bilhões.
 
+**Atualização (18/12/2026): o deserto acabou.** Na perna de 1T a
+1,1 trilhão, o deserto recorde fechou em **723.193.137.778 ordinais**
+(308.379.608.985 → 1.031.572.746.763) com o triplo 283, e vieram 9
+triplos novos (283–291), todos **T1=T3=T7 com o T9 atrás** — o desenho
+girado, quem ficou fora foi o outro quadrático. Acumulados em 1,1T:
+291 triplos; deserto aberto de 46.299.593.036 ordinais desde o
+triplo 291. Detalhes em
+[`dados/fechamento-1100b.md`](../dados/fechamento-1100b.md) e
+[`dados/triplos-283-291.csv`](../dados/triplos-283-291.csv). A leitura
+não muda: foram 723 bilhões de espera para 9 instantes.
+
 Leitura dele, e os números concordam: **a corrida é deserto, ilha é
 exceção.** 282 instantes de triplo contra centenas de bilhões de
 ordinais de espera. Quem só olha o fechamento vê empate; quem corre
@@ -87,10 +99,12 @@ e entre um e outro, espera. O maior deserto fechado foi de
 364.974.289.514, até o primeiro ABBA dos 899 bilhões, no ordinal
 899.265.754.830. Mais de meio trilhão sem um único duplo-duplo.
 
-O deserto aberto agora é de **99.648.109.354 ordinais**: do último
-duplo-duplo, no ordinal 900.351.890.646, até o fechamento de
-1 trilhão. Somando os dois — o maior fechado e o aberto — são
-**633.939.574.670 ordinais** de espera em só dois intervalos.
+O deserto aberto ao fechar 1 trilhão era de **99.648.109.354
+ordinais**: do último duplo-duplo, no ordinal 900.351.890.646, até
+1T. Somando os dois — o maior fechado e esse aberto — são
+**633.939.574.670 ordinais** de espera em só dois intervalos. Em
+1,1 trilhão o aberto cresceu para **199.648.109.354 ordinais**,
+sem duplo-duplo novo na perna 1T–1,1T.
 
 E somando todos os desertos fechados entre os 872 eventos, são
 **900.351.890.642 ordinais** em 871 intervalos, média de

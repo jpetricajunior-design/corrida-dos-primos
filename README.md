@@ -4,7 +4,7 @@
 
 *English abstract: [ABSTRACT-EN.md](ABSTRACT-EN.md) · How to cite: [CITATION.cff](CITATION.cff)*
 
-Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **1 trilhão de ordinais** — isto é, até o 1.000.000.000.000º primo. Sem amostragem, sem pular primo.
+Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **1,1 trilhão de ordinais** — isto é, até o 1.100.000.000.000º primo. Sem amostragem, sem pular primo.
 
 ![Corrida dos Primos — cortes de 1 bilhão, 0 a 1 trilhão de ordinais](figuras/corrida-0-1t-grafico.svg)
 
@@ -290,6 +290,41 @@ cortes em [`dados/cortes-901-1000.csv`](dados/cortes-901-1000.csv) e
 relatórios por bilhão em
 [`dados/relatorios-1b-901-1000.md`](dados/relatorios-1b-901-1000.md).
 
+## Perna de 1 trilhão a 1,1 trilhão (2026-12-17/18) — o deserto acabou
+
+A corrida continuou de 1T a **1.100.000.000.000 ordinais exatos**, primo a
+primo, rumo à aposta de Joel de 1,5 trilhão, com corte e relatório a cada
+1 bilhão e registro dos 14 tipos de empate por padrão. Fechamento: último
+primo **33.104.443.604.521**; T1=275.000.028.873,
+**T3=275.000.048.240 (líder, margem de 2.976 sobre o T7)**,
+T7=275.000.045.264, T9=274.999.877.621; amplitude 170.619, miolo 167.643.
+
+**O deserto recorde de triplos fechou em 723.193.137.778 ordinais**
+(308.379.608.985 → 1.031.572.746.763). Vieram **9 triplos novos
+(283–291), todos no padrão T1=T3=T7 com o T9 atrás** (61.283 a 100.354),
+em dois cachos: 283–286 perto de 1.031,57B e 287–291 perto de
+1.053,70B. É o desenho das ilhas girado: desta vez quem ficou fora do
+miolo foi o T9, atrás, e o trio que apertou foi T1/T3/T7. Tabela em
+[`dados/triplos-283-291.csv`](dados/triplos-283-291.csv), ledger em
+[`dados/eventos-1000-1100.csv`](dados/eventos-1000-1100.csv). Deserto
+aberto ao fechar 1,1T: 46.299.593.036 ordinais desde o triplo 291.
+
+No trecho: 4.213.320 pares simples (T3=T7 2.004.779 · T1=T7 1.564.002 ·
+T1=T3 644.539 · demais padrões 0), **nenhum duplo-duplo** (deserto
+aberto de 199.648.109.354 ordinais desde o ordinal 900.351.890.646),
+9 triplos, nenhum quádruplo. Nos 100 cortes, T3 liderou 67, T7 liderou
+31 e T1 liderou 2; T9 ficou em último nos 100.
+
+**Empates acumulados 0–1,1T (14 tipos):** 43.727.610 pares simples
+(T1=T9 15.985.024 · T3=T7 14.781.935 · T1=T7 4.212.918 · T1=T3
+3.503.447 · T7=T9 2.874.955 · T3=T9 2.369.331), 872 duplo-duplos
+(860 ABBA + 12 AABB; ABAB = 0), 291 triplos (T1=T3=T9 111 · T1=T7=T9
+80 · T1=T3=T7 73 · T3=T7=T9 27), 0 quádruplos — 43.728.773 event ties.
+Detalhes em [`dados/fechamento-1100b.md`](dados/fechamento-1100b.md),
+cortes em [`dados/cortes-1001-1100.csv`](dados/cortes-1001-1100.csv) e
+relatórios por bilhão em
+[`dados/relatorios-1b-1001-1100.md`](dados/relatorios-1b-1001-1100.md).
+
 ## Análise: o espelho dos quadráticos (600B–752B)
 
 No trecho final da corrida, três terminais brigaram em cima e o T1 ficou
@@ -312,7 +347,10 @@ T1/T3/T9 apertando, T1 (o termômetro) subindo — mas ele não prevê: em
 574B o desenho estava completo e mais apertado que na véspera do triplo
 201, e nenhum triplo saiu nos 426B seguintes. São só 4 episódios
 independentes de triplo em 1 trilhão, então o que os dados sustentam hoje
-é uma taxa de risco, não uma equação de previsão. Estudo completo, com
+é uma taxa de risco, não uma equação de previsão. **Atualização de
+18/12/2026:** o positivo fora da amostra chegou — os triplos 283–291,
+no padrão girado T1=T3=T7 com o T9 fora — e o estudo ganhou um adendo
+com a medição do desenho que antecedeu. Estudo completo, com
 teste fora da amostra, em
 [`analises/cruzamento-equacao.md`](analises/cruzamento-equacao.md);
 variáveis por corte em
@@ -331,9 +369,10 @@ viés no caminho. Tabela e leitura em
 [`analises/proporcao-por-magnitude.md`](analises/proporcao-por-magnitude.md);
 dados em
 [`dados/proporcao-por-magnitude.csv`](dados/proporcao-por-magnitude.csv).
-O mesmo texto traz a proporção do deserto dos triplos e os desertos
+O mesmo texto traz a proporção do deserto dos triplos — o recorde
+fechou em 723.193.137.778 ordinais com o triplo 283 — e os desertos
 dos duplo-duplos: maior fechado de 534.291.465.316 ordinais, aberto de
-99.648.109.354, soma dos dois de 633.939.574.670 — corrida de desertos.
+199.648.109.354 em 1,1T — corrida de desertos.
 E os desertos dos pares simples (39.514.290 em 1T): no trecho com
 relatório por bilhão (500B–1T), maior fechado de 43.082.464.967
 ordinais, aberto de 2.333.926.019, soma dos dois de 45.416.390.986 —
@@ -411,6 +450,12 @@ dados/
   cruzamento-variaveis-por-corte.csv variáveis de cruzamento nos 1000 cortes de 1 bilhão
   cruzamento-oasis-drenagens-100b.csv maiores altas e quedas de 100B por terminal
   proporcao-por-magnitude.csv    contagens por terminal, de 10 primos a 1 trilhão de ordinais
+  triplos-283-291.csv            os 9 triplos de 1,03T (T1=T3=T7, T9 atrás); deserto recorde fechado
+  cortes-1001-1100.csv           cortes exatos de 1 bilhão, 1001B a 1,1T ordinais
+  relatorios-1b-1001-1100.md     relatório de cada bilhão da perna 1T-1,1T
+  eventos-1000-1100.csv          9 triplos do trecho, um a um (nenhum duplo-duplo)
+  estado-final-1100b.json        estado final ao fechar 1,1 trilhão de ordinais
+  fechamento-1100b.md            resumo do fechamento em 1,1T, triplos 283-291 e acumulados 0-1,1T
 analises/
   espelho-quadraticos-600-752b.md  o abismo do T1 e a troca de papel dos quadráticos
   cruzamento-equacao.md          cruzamento dos dados, teste fora da amostra e esboço de equação
@@ -424,8 +469,8 @@ codigo/
   corrida_triplo201.cpp          motor da peneira e da classificação de eventos
   runner_triplo201.py            executor em blocos retomáveis
   motor_cortes.cpp               motor dos cortes de 1 bilhão a partir dos checkpoints de bloco
-  motor_perna.cpp                motor das pernas 500B-1T (roda-30, empates por padrão, corte a cada 1B)
-  runner_perna.py                executor retomável das pernas 500B-1T
+  motor_perna.cpp                motor das pernas 500B-1,1T (roda-30, empates por padrão, corte a cada 1B)
+  runner_perna.py                executor retomável das pernas 500B-1,1T
 ```
 
 ## Licença
