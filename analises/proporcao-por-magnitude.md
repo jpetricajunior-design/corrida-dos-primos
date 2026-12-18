@@ -109,12 +109,19 @@ sem duplo-duplo novo na perna 1T–1,1T.
 E somando todos os desertos fechados entre os 872 eventos, são
 **900.351.890.642 ordinais** em 871 intervalos, média de
 ~1.033.699.071 ordinais por intervalo. A soma fecha por telescópio
-(último evento menos o primeiro), então vale exata mesmo com a lacuna
-declarada: 108 duplo-duplos entre 125 e 200 bilhões de ordinais não
-têm ledger um a um nos arquivos locais desta medição — só o acumulado
-é conhecido (nenhum entre 180 e 200 bilhões). O recorde fechado vale
-mesmo com a lacuna: o maior buraco possível nesse trecho é bem menor
-que 534 bilhões.
+(último evento menos o primeiro). A lacuna que existia nesta medição
+foi **fechada em 18 de dezembro de 2026**: os 108 duplo-duplos entre
+125 e 200 bilhões de ordinais (nº 678 a 785, todos ABBA, do ordinal
+155.949.657.376 ao 175.326.886.084, nenhum entre 180 e 200 bilhões)
+foram recuperados por recálculo primo a primo a partir do corte de
+125B, reproduzindo exatos os cortes salvos de 131B a 141B e de 151B a
+200B, e estão listados um a um em
+[`dados/duplo-duplos-abba-125b-200b.csv`](../dados/duplo-duplos-abba-125b-200b.csv).
+O acumulado conferiu: 785 duplo-duplos até 200B, 835 até 250B. O
+recálculo também achou divergência de ±1 entre terminais nos cortes
+salvos de 145B e 146B, corrigida nas tabelas de cortes. Com o ledger
+completo, o maior deserto fechado do trecho 125B–200B fica muito
+abaixo dos 534 bilhões do recorde, que se mantém.
 
 Leitura dele, de novo: **corrida de desertos.** Triplo ou duplo-duplo,
 o evento é instante e a espera é a corrida. Quem só olha o fechamento

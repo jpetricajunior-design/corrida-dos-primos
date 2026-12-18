@@ -189,6 +189,7 @@ O relatório completo está em [`dados/relatorio-empates-0-500b.md`](dados/relat
 As duas lacunas da primeira versão foram **fechadas por recálculo primo a primo em 16 de dezembro de 2026**, de 200B a 500B ordinais, reproduzindo exatamente os fechamentos de 250B, 300B, 310B, 320B, 330B, 350B e 500B:
 
 - **Os 50 duplo-duplos ABBA entre 200 e 250 bilhões** (nº 786 a 835) estão listados um a um em [`dados/duplo-duplos-abba-200b-250b.csv`](dados/duplo-duplos-abba-200b-250b.csv), com ordinal, primo e os quatro contadores — do ordinal 239.994.457.034 ao 247.797.582.170.
+- **Os 108 duplo-duplos ABBA entre 125 e 200 bilhões** (nº 678 a 785), última lacuna de ledger da corrida, foram recuperados por recálculo primo a primo em 18 de dezembro de 2026, a pedido de Joel, e estão listados um a um em [`dados/duplo-duplos-abba-125b-200b.csv`](dados/duplo-duplos-abba-125b-200b.csv), com ordinal, primo e os quatro contadores — do ordinal 155.949.657.376 ao 175.326.886.084, nenhum entre 180 e 200 bilhões, conferindo o acumulado conhecido (785 até 200B, 835 até 250B). O recálculo reproduziu exatos os cortes salvos de 131B a 141B e de 151B a 200B; nos cortes salvos de 145B e 146B achou divergência de ±1 entre terminais (T3/T7 em 145B, T3/T9 em 146B), corrigida nas tabelas de cortes com a fonte anotada na linha.
 - **Pares simples por padrão, completo 0–500B**, em [`dados/pares-por-padrao-0-500b.csv`](dados/pares-por-padrao-0-500b.csv): T1=T9 12.440.186 (43,13%) · T3=T7 8.650.951 (29,99%) · T1=T7 2.648.916 · T1=T3 1.878.045 · T7=T9 1.848.548 · T3=T9 1.377.434. Total 28.844.080, soma conferida.
 
 Este relatório é só da corrida original por ordinais. A corrida das lideranças (0 a 18,3 trilhões em valor) é outra corrida, com repositório próprio, e não entra aqui.
@@ -524,6 +525,7 @@ dados/
   resumo-final-500b.json         resumo do fechamento em 500 bilhões, com os empates 0–500B
   marcos-350-500b.json           marcos exatos a cada 5 bilhões de ordinais, de 355B a 500B
   relatorio-empates-0-500b.md    relatório de todos os empates, do zero a 500 bilhões de ordinais
+  duplo-duplos-abba-125b-200b.csv os 108 duplo-duplos ABBA nº 678–785, um a um (recálculo 2026-12-18)
   duplo-duplos-abba-200b-250b.csv os 50 duplo-duplos ABBA nº 786–835, um a um (recálculo)
   pares-por-padrao-0-500b.csv    pares simples por padrão: 0–250B, 250B–500B e total 0–500B
   cortes-1b-0-500b.csv           contadores T1/T3/T7/T9 e último primo em cada corte de 1 bilhão, 1B a 500B
