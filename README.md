@@ -6,9 +6,9 @@
 
 Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **2 trilhões de ordinais** — isto é, até o 2.000.000.000.000º primo. Sem amostragem, sem pular primo.
 
-![Corrida dos Primos — cortes de 1 bilhão, 0 a 1 trilhão de ordinais](figuras/corrida-0-1t-grafico.svg)
+![Corrida dos Primos — cortes de 1 bilhão, 0 a 2 trilhões de ordinais](figuras/corrida-0-2t-grafico.svg)
 
-Contadores T1/T3/T7/T9 em desvio da média, amplitude e miolo, nos 1000 cortes de 1 bilhão de ordinais ([dados/cortes-1b-0-1t.csv](dados/cortes-1b-0-1t.csv)), sem suavização. Nos 1000 cortes, T3 liderou 550, T7 liderou 425, T9 liderou 22 e T1 liderou 3; T3 nunca ficou em último.
+Contadores T1/T3/T7/T9 em desvio da média, amplitude e miolo, nos 2000 cortes de 1 bilhão de ordinais, sem suavização. Nos 2000 cortes, T7 liderou 1063, T3 liderou 910, T9 liderou 22 e T1 liderou 5; T3 nunca ficou em último. O gráfico do marco anterior, 0 a 1 trilhão, está em [figuras/corrida-0-1t-grafico.svg](figuras/corrida-0-1t-grafico.svg).
 
 ![Triplos 244 a 282](figuras/triplos-244-282.svg)
 
@@ -433,6 +433,18 @@ aberto; duplo-duplos, 313.161.428.834 ordinais desde o ordinal
 [`dados/cortes-1901-2000.csv`](dados/cortes-1901-2000.csv) e relatórios
 por bilhão em [`dados/relatorios-1b-1901-2000.md`](dados/relatorios-1b-1901-2000.md).
 
+![Corrida dos Primos — 0 a 2 trilhões de ordinais, corte a corte](figuras/corrida-0-2t-grafico.svg)
+
+O gráfico do marco, 0 a 2 trilhões corte a corte (soma conferida nos
+2000 cortes), está em
+[`figuras/corrida-0-2t-grafico.svg`](figuras/corrida-0-2t-grafico.svg).
+O vídeo do gráfico — 83 segundos, 1 frame por corte de 1 bilhão, com o
+triplo 291 marcado — é
+[`corrida-0-2t-video.mp4`](https://drive.google.com/file/d/1L6uXv6fgN3rW1Qev8-UOQpjkx78BFgLT/view?usp=drivesdk),
+guardado na pasta 01 da Corrida dos Primos no Google Drive do autor: o
+arquivo MP4 é binário e não entra neste repositório pela rota de
+publicação usada, então o link fica registrado aqui.
+
 ## Análise: o espelho dos quadráticos (600B–752B)
 
 No trecho final da corrida, três terminais brigaram em cima e o T1 ficou
@@ -615,6 +627,7 @@ analises/
   cruzamento-equacao.md          cruzamento dos dados, teste fora da amostra e esboço de equação
   proporcao-por-magnitude.md     empate eterno no limite, viés no caminho, magnitude a magnitude
 figuras/
+  corrida-0-2t-grafico.svg       gráfico dos cortes de 1 bilhão, 0 a 2 trilhões de ordinais
   corrida-0-1t-grafico.svg       gráfico dos cortes de 1 bilhão, 0 a 1 trilhão de ordinais
   corrida-cortes-1b-grafico.svg  gráfico dos cortes de 1 bilhão, 0 a 500 bilhões de ordinais
   triplos-201-243.svg            gráfico do cacho 201–243
