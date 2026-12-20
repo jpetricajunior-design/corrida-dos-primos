@@ -4,11 +4,11 @@
 
 *English abstract: [ABSTRACT-EN.md](ABSTRACT-EN.md) · How to cite: [CITATION.cff](CITATION.cff)*
 
-Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **2 trilhões de ordinais** — isto é, até o 2.000.000.000.000º primo. Sem amostragem, sem pular primo.
+Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **2,2 trilhões de ordinais** — isto é, até o 2.200.000.000.000º primo. Sem amostragem, sem pular primo.
 
-![Corrida dos Primos — cortes de 1 bilhão, 0 a 2 trilhões de ordinais](figuras/corrida-0-2t-grafico.svg)
+![Corrida dos Primos — cortes de 1 bilhão, 0 a 2,2 trilhões de ordinais](figuras/corrida-0-2t2-grafico.svg)
 
-Contadores T1/T3/T7/T9 em desvio da média, amplitude e miolo, nos 2000 cortes de 1 bilhão de ordinais, sem suavização. Nos 2000 cortes, T7 liderou 1063, T3 liderou 910, T9 liderou 22 e T1 liderou 5; T3 nunca ficou em último. O gráfico do marco anterior, 0 a 1 trilhão, está em [figuras/corrida-0-1t-grafico.svg](figuras/corrida-0-1t-grafico.svg).
+Contadores T1/T3/T7/T9 em desvio da média, amplitude e miolo, nos 2200 cortes de 1 bilhão de ordinais, sem suavização. Nos 2200 cortes, T3 liderou 1097, T7 liderou 1076, T9 liderou 22 e T1 liderou 5; T3 nunca ficou em último. Os gráficos dos marcos anteriores estão em [figuras/corrida-0-2t-grafico.svg](figuras/corrida-0-2t-grafico.svg) (0 a 2 trilhões) e [figuras/corrida-0-1t-grafico.svg](figuras/corrida-0-1t-grafico.svg) (0 a 1 trilhão).
 
 ![Triplos 244 a 282](figuras/triplos-244-282.svg)
 
@@ -444,6 +444,53 @@ triplo 291 marcado — é
 guardado na pasta 01 da Corrida dos Primos no Google Drive do autor: o
 arquivo MP4 é binário e não entra neste repositório pela rota de
 publicação usada, então o link fica registrado aqui.
+
+## Fechamento: 2,2 trilhões de ordinais (2026-12-20)
+
+Depois do marco de 2 trilhões, a corrida seguiu primo a primo e parou
+exatamente em 2,2 trilhões de ordinais, por ordem de Joel:
+
+| | |
+|---|---|
+| Ordinal final | **2.200.000.000.000** |
+| Último primo | **67.787.626.112.971** |
+| T3 | **550.000.076.178 (líder, margem de 82.683 sobre o T7)** |
+| T7 | 549.999.993.495 |
+| T1 | 549.999.987.836 |
+| T9 | 549.999.942.489 |
+| Ordem | T3 > T7 > T1 > T9 |
+| Amplitude (1º−4º) | 133.689 |
+| Miolo (2º−4º) | 51.006 |
+| Triplos acumulados | **291** |
+| Duplo-duplos acumulados | **899** |
+| Quádruplos acumulados | **0** |
+
+No trecho 2T–2,2T: 6.198.349 pares simples, nenhum duplo-duplo, nenhum
+triplo, nenhum quádruplo. **Empates acumulados 0–2,2T:** 66.699.645
+pares simples, 899 duplo-duplos, 291 triplos, 0 quádruplos —
+66.700.835 event ties.
+
+**Desertos abertos em 2,2T:** triplos, **1.146.299.593.036 ordinais**
+desde o triplo 291 (ordinal 1.053.700.406.964) — o deserto passou de
+1 trilhão de ordinais; duplo-duplos, 513.161.428.834 ordinais desde o
+ordinal 1.686.838.571.166. Detalhes em
+[`dados/fechamento-2200b.md`](dados/fechamento-2200b.md), cortes em
+[`dados/cortes-2001-2100.csv`](dados/cortes-2001-2100.csv) e
+[`dados/cortes-2101-2200.csv`](dados/cortes-2101-2200.csv).
+
+![Corrida dos Primos — 0 a 2,2 trilhões de ordinais, corte a corte](figuras/corrida-0-2t2-grafico.svg)
+
+O gráfico 0 a 2,2 trilhões corte a corte (soma conferida nos 2200
+cortes) está em
+[`figuras/corrida-0-2t2-grafico.svg`](figuras/corrida-0-2t2-grafico.svg).
+O vídeo do gráfico — 91 segundos, vertical, 1 frame por corte de
+1 bilhão, com o triplo 291 marcado e o fechamento em 2,2T — é
+[`corrida-0-2t2-video.mp4`](https://drive.google.com/file/d/1ASBhwtCrQDI5eHEEBHYcj2thEHsV6eaA/view?usp=drivesdk),
+guardado na pasta 01 da Corrida dos Primos no Google Drive do autor,
+junto com o gráfico em PNG
+([`corrida-0-2t2-grafico.png`](https://drive.google.com/file/d/1QDCqUAZPdgkFA0AwGxeViNtnmoPJeMQq/view?usp=drivesdk)):
+PNG e MP4 são binários e não entram neste repositório pela rota de
+publicação usada, então os links ficam registrados aqui.
 
 ## Análise: o espelho dos quadráticos (600B–752B)
 

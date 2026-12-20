@@ -1,0 +1,14 @@
+{
+ "ordinal": 2100000000000,
+ "ultimo_primo": 64605270476497,
+ "proximo_inicio_valor": 64605270476498,
+ "T1": 524999973400, "T3": 525000052136, "T7": 525000010531, "T9": 524999963931,
+ "alvo_ordinal": 2100000000000,
+ "ultimo_triplo_ordinal": 1053700406964, "ultimo_dd_ordinal": 1686838571166,
+ "trecho_pares": [0,224852,1438691,10282,0,832806],
+ "trecho_dd": {"abba": 0, "aabb": 0, "abab": 0},
+ "trecho_triplos_padrao": [0,0,0,0],
+ "trecho_quadruplos": 0,
+ "trecho_lideranca": {"tomadas": [0,2662,2525,0], "tempo": [0,95140594836,4859394882,0], "empate_episodios": [0,0,0,0,0,0,5187,0,0,0,0,0,0,0,0,0], "empate_ordinais": [0,0,0,0,0,0,10282,0,0,0,0,0,0,0,0,0], "prev_mask": 2},
+ "trecho_event_ties": 2506631
+}
