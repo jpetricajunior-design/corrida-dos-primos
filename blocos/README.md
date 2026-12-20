@@ -19,7 +19,7 @@ O próximo primo começa um bloco novo.
 Os primeiros blocos:
 
 ```text
-371379 | 1337 | 1931 | 3719 | ...
+371379 | 3917 | 13739 | 17139 | 3971 | ...
 ```
 
 O primeiro bloco tem tamanho 6 e fecha com o terminal 9, no primo 19.
