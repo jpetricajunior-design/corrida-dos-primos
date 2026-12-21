@@ -6,6 +6,9 @@
 
 **Autor:** Joel Petrica Junior
 **Registro:** 20 de dezembro de 2026
+**Método e verificação:** [METODO-E-VERIFICACAO.md](METODO-E-VERIFICACAO.md)
+— regra exata, o que é e o que não é registrado, contaminação de
+2026-12-20, onde fica o banco e checksums de conferência.
 
 ---
 
