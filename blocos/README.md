@@ -204,6 +204,27 @@ O banco completo (fechamentos de 100 milhões de blocos até
 Drive, na pasta da corrida; ver
 [METODO-E-VERIFICACAO.md](METODO-E-VERIFICACAO.md).
 
+## Mapa de oásis e sede — trechos de 100 milhões de blocos
+
+Arquivo: [`mapa-oasis-100m.csv`](mapa-oasis-100m.csv) — 1.306 trechos de
+100 milhões de blocos, de 0 a 130,6 bilhões de blocos (o estado final de
+130,67 bilhões fica nos arquivos finais; o mapa usa o corte de 100 milhões).
+
+Cada linha traz o tamanho médio do bloco no trecho e quanto cada terminal
+(1, 3, 7, 9) ganhou naquele trecho. **Oásis** é o terminal que mais ganhou
+no trecho; **sede** é o que menos ganhou; a última coluna é a diferença
+entre os dois.
+
+- Oásis por terminal: 7 e 9 empatados com 341 trechos cada, 1 com 327,
+  3 com 297.
+- Sede por terminal: 9 com 349 trechos, 1 com 334, 3 com 312, 7 com 311.
+- Maior diferença: trecho 116,4–116,5 bilhões, o 1 ganhou 38.753 a mais
+  que o 7.
+- Menor diferença: trecho 4,4–4,5 bilhões, só 951 entre o que mais ganhou
+  (9) e o que menos ganhou (1).
+- O tamanho médio do bloco sobe de 7,468 no primeiro trecho para 7,673
+  no último: primo rareando, bloco demorando mais para fechar.
+
 ## Top 300 maiores blocos — até 130,67 bilhões de blocos (final)
 
 Base recalculada primo a primo, em trechos validados por delta
