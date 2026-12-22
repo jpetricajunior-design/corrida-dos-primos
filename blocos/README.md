@@ -178,15 +178,15 @@ aparece no fim, para fechar o bloco:
 9133993113393919193311139391131311919913113313139393919391391913313193399139313319993111191393393199197
 ```
 
-## Top 300 maiores blocos — até 119,94 bilhões de blocos
+## Top 300 maiores blocos — até 120,30 bilhões de blocos
 
 Base recalculada primo a primo, em trechos validados por delta
 exato contra os estados salvos da corrida, até
 **23.000.000.000 de blocos**, ponto em que o recálculo igualou a
 corrida. Daí em diante o motor registra direto todo bloco de
 tamanho 48 ou mais. Tabela abaixo com a corrida em
-**119.940.000.000 de blocos**; candidatos de tamanho 48 ou mais:
-**69.422** no total (57.820 novos do motor após 23 bilhões);
+**120.300.000.000 de blocos**; candidatos de tamanho 48 ou mais:
+**69.657** no total (58.055 novos do motor após 23 bilhões);
 corte do top 300 em tamanho **63**; recorde **103**.
 
 | # | Tamanho | Bloco | Primo que fecha | Fecha com |
@@ -486,8 +486,8 @@ corte do top 300 em tamanho **63**; recorde **103**.
 | 293 | 64 | 117.666.216.186 | 26.907.228.763.897 | 7 |
 | 294 | 64 | 117.776.286.716 | 26.933.338.313.857 | 7 |
 | 295 | 64 | 118.215.237.941 | 27.037.473.803.761 | 1 |
-| 296 | 63 | 912.557.922 | 170.686.551.419 | 9 |
-| 297 | 63 | 2.144.052.103 | 416.764.399.057 | 7 |
-| 298 | 63 | 3.536.761.183 | 702.670.671.839 | 9 |
-| 299 | 63 | 4.657.920.690 | 936.419.159.251 | 1 |
-| 300 | 63 | 5.121.601.032 | 1.033.805.516.543 | 3 |
+| 296 | 64 | 120.178.354.846 | 27.503.367.430.109 | 9 |
+| 297 | 63 | 912.557.922 | 170.686.551.419 | 9 |
+| 298 | 63 | 2.144.052.103 | 416.764.399.057 | 7 |
+| 299 | 63 | 3.536.761.183 | 702.670.671.839 | 9 |
+| 300 | 63 | 4.657.920.690 | 936.419.159.251 | 1 |
