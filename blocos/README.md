@@ -178,15 +178,41 @@ aparece no fim, para fechar o bloco:
 9133993113393919193311139391131311919913113313139393919391391913313193399139313319993111191393393199197
 ```
 
-## Top 300 maiores blocos — até 128,21 bilhões de blocos
+## Estado final — parada em 1 trilhão ordinal
+
+Por ordem de Joel (2026-12-21), a corrida parou no primeiro
+checkpoint após 1 trilhão ordinal e não foi relançada:
+**130.670.000.000 de blocos**, **1.000.051.747.030 terminais**
+(ordinal **1.000.051.747.032**), último primo
+**29.997.830.208.077**, tamanho médio de bloco **7,653262**.
+
+| Terminal | Contagem |
+| ---: | ---: |
+| 7 | 250.012.988.305 |
+| 3 | 250.012.944.779 |
+| 1 | 250.012.913.996 |
+| 9 | 250.012.899.950 |
+
+Líder **7**, por **43.526** sobre o 3; amplitude **88.355**;
+miolo (2º menos 4º) **44.829**. Liderança isolada nos
+fechamentos: 3 com 72.096.282.888 · 7 com 55.203.040.713 ·
+9 com 2.928.369.242 · 1 com 440.521.081; empates no topo
+1.786.076. Desertos máximos: 1 = 76 · 3 = 80 · 7 = 107 ·
+9 = 79. Recorde **103**, segundo **81**, terceiro **79**.
+O banco completo (fechamentos de 100 milhões de blocos até
+130,6 bilhões e os arquivos finais de 130,67 bilhões) está no
+Drive, na pasta da corrida; ver
+[METODO-E-VERIFICACAO.md](METODO-E-VERIFICACAO.md).
+
+## Top 300 maiores blocos — até 130,67 bilhões de blocos (final)
 
 Base recalculada primo a primo, em trechos validados por delta
 exato contra os estados salvos da corrida, até
 **23.000.000.000 de blocos**, ponto em que o recálculo igualou a
 corrida. Daí em diante o motor registra direto todo bloco de
-tamanho 48 ou mais. Tabela abaixo com a corrida em
-**128.210.000.000 de blocos**; candidatos de tamanho 48 ou mais:
-**74.668** no total (63.066 novos do motor após 23 bilhões);
+tamanho 48 ou mais. Tabela abaixo com a corrida parada em
+**130.670.000.000 de blocos**; candidatos de tamanho 48 ou mais:
+**76.225** no total (64.623 novos do motor após 23 bilhões);
 corte do top 300 em tamanho **64**; recorde **103**.
 
 | # | Tamanho | Bloco | Primo que fecha | Fecha com |
