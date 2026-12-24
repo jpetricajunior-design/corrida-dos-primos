@@ -538,3 +538,16 @@ corte do top 300 em tamanho **64**; recorde **103**.
 | 298 | 64 | 110.965.063.784 | 25.319.261.952.917 | 7 |
 | 299 | 64 | 114.663.699.500 | 26.195.312.331.367 | 7 |
 | 300 | 64 | 115.494.950.554 | 26.392.339.599.401 | 1 |
+
+## Análise: seleção mod 210 e cauda sub-geométrica (2026-12-24)
+
+Nos 35.994.924 blocos longos (L = 30 a 103) da reconstituição
+completa, o primo que fecha prefere a classe 181 mod 210
+(+17,43%) e evita a classe 29 (-14,33%), razão 1,371, e a cauda
+de tamanhos é sub-geométrica (teste fora da amostra em
++0,22 sigma, contra -7,29 sigma do geométrico), com a ressalva
+do modelo nulo registrada no documento:
+[ANALISE-MOD210-CAUDA.md](ANALISE-MOD210-CAUDA.md), com
+[mod210-primo-fecha.csv](mod210-primo-fecha.csv),
+[cauda-ajustes.csv](cauda-ajustes.csv) e
+[gráfico](mod210-cauda.svg).
