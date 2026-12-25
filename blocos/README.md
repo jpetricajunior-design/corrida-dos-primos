@@ -6,6 +6,10 @@
 
 **Autor:** Joel Petrica Junior
 **Registro:** 20 de dezembro de 2026
+**Relatório geral final:** [RELATORIO-GERAL-BLOCOS.md](RELATORIO-GERAL-BLOCOS.md)
+— estado final, recordes, reconstituição bloco a bloco auditada,
+empates no fechamento, distribuição de tamanhos e onde fica o arquivo
+completo.
 **Método e verificação:** [METODO-E-VERIFICACAO.md](METODO-E-VERIFICACAO.md)
 — regra exata, o que é e o que não é registrado, contaminação de
 2026-12-20, onde fica o banco e checksums de conferência.
@@ -551,3 +555,15 @@ do modelo nulo registrada no documento:
 [mod210-primo-fecha.csv](mod210-primo-fecha.csv),
 [cauda-ajustes.csv](cauda-ajustes.csv) e
 [gráfico](mod210-cauda.svg).
+
+## Relatório geral final e reconstituição (2026-12-24)
+
+Os blocos 1 a 130.670.000.000 foram reconstituídos primo a primo
+(130.670 faixas de 1 milhão de blocos, sem lacuna) e o estado final
+bateu exato com o original. Empates no fechamento: sem empate
+130.664.823.581 · um par 5.176.254 · dois pares 130 · triplo 35 ·
+quatro iguais 0. Ledger individual dos 165 fechamentos com dois pares
+ou triplo: [ledger-empates-fechamento-completo.csv](ledger-empates-fechamento-completo.csv).
+Autópsia do bloco recorde 103: [AUTOPSIA-BLOCO-103.md](AUTOPSIA-BLOCO-103.md),
+dados em [autopsia-candidatos.csv](autopsia-candidatos.csv). Relatório
+geral completo: [RELATORIO-GERAL-BLOCOS.md](RELATORIO-GERAL-BLOCOS.md).

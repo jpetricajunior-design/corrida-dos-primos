@@ -4,7 +4,7 @@
 
 *English abstract: [ABSTRACT-EN.md](ABSTRACT-EN.md) · How to cite: [CITATION.cff](CITATION.cff)*
 
-Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **2,2 trilhões de ordinais** — isto é, até o 2.200.000.000.000º primo. Sem amostragem, sem pular primo.
+Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **3 trilhões de ordinais** — isto é, até o 3.000.000.000.000º primo. Sem amostragem, sem pular primo. Relatório geral final: [dados/RELATORIO-GERAL-3000b.md](dados/RELATORIO-GERAL-3000b.md). O gráfico abaixo é o marco anterior, 0 a 2,2 trilhões de ordinais.
 
 ![Corrida dos Primos — cortes de 1 bilhão, 0 a 2,2 trilhões de ordinais](figuras/corrida-0-2t2-grafico.svg)
 
@@ -491,6 +491,45 @@ junto com o gráfico em PNG
 ([`corrida-0-2t2-grafico.png`](https://drive.google.com/file/d/1QDCqUAZPdgkFA0AwGxeViNtnmoPJeMQq/view?usp=drivesdk)):
 PNG e MP4 são binários e não entram neste repositório pela rota de
 publicação usada, então os links ficam registrados aqui.
+
+## Fechamento: 3 trilhões de ordinais (2026-12-25)
+
+Retomada em 2026-12-24, por ordem de Joel, do fechamento de 2,2 trilhões
+de ordinais até exatamente **3.000.000.000.000 ordinais**, primo a primo,
+sem passar do limite:
+
+| | |
+|---|---|
+| Ordinal final | **3.000.000.000.000** |
+| Último primo | **93.400.375.993.241** |
+| T3 | **750.000.119.574 (líder, margem de 42.207 sobre o T7)** |
+| T7 | 750.000.077.367 |
+| T9 | 749.999.938.912 |
+| T1 | 749.999.864.145 |
+| Ordem | T3 > T7 > T9 > T1 |
+| Amplitude (1º−4º) | 255.429 |
+| Miolo (2º−4º) | 213.222 |
+| Triplos acumulados | **291** |
+| Duplo-duplos acumulados | **899** |
+| Quádruplos acumulados | **0** |
+
+Nos 800.000.000.000 ordinais do trecho 2,2T–3T: 12.220.126 pares
+simples, nenhum duplo-duplo, nenhum triplo, nenhum quádruplo.
+**Empates acumulados 0–3T:** 78.919.771 pares simples, 899
+duplo-duplos, 291 triplos, 0 quádruplos — 78.920.961 event ties.
+
+**Desertos abertos em 3T:** triplos, **1.946.299.593.036 ordinais**
+desde o triplo 291 (ordinal 1.053.700.406.964); duplo-duplos,
+**1.313.161.428.834 ordinais** desde o ordinal 1.686.838.571.166.
+
+Relatório geral final, com liderança do trecho, fechamentos das oito
+pernas e validação: [dados/RELATORIO-GERAL-3000b.md](dados/RELATORIO-GERAL-3000b.md).
+Dados das oito pernas em `dados/` (cortes de 1 bilhão, relatórios de
+cada bilhão, eventos, estado final e fechamento por perna), da perna
+2,2T–2,3T à perna final 2,9T–3T:
+[dados/fechamento-3000b.md](dados/fechamento-3000b.md),
+[dados/cortes-2901-3000.csv](dados/cortes-2901-3000.csv),
+[dados/estado-final-3000b.json](dados/estado-final-3000b.json).
 
 ## Análise: o espelho dos quadráticos (600B–752B)
 
