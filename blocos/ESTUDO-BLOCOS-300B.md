@@ -5,7 +5,7 @@
 **Estado final:** ordinal 2.300.773.050.044; último primo 70.999.333.039.571;
 T1 575.193.163.963, T3 575.193.377.687, T7 575.193.240.241,
 T9 575.193.268.151; líder T3, margem 109.536, amplitude 213.724,
-miolo 104.188. Recorde 103; pódio 103/81/81/81. Candidatos de tamanho 45
+miolo 104.188 (amplitude = maior contador menos o menor; miolo = segundo maior contador menos o menor). Recorde 103; pódio 103/81/81/81. Candidatos de tamanho 45
 ou mais: 522.536. Empates de fechamento: 8.910.059, triplos 36
 (dif1 3, dif3 7, dif7 16, dif9 10), quádruplo 0. Desertos máximos:
 T1 81, T3 80, T7 107, T9 82. Drive completo até 300 bilhões de blocos;
@@ -45,7 +45,7 @@ entre 80 e 103; observamos no fechamento 4 blocos (três de 81 e o 103) e
 largura do buraco é normal; o anormal é o endereço do maior bloco: tamanho
 103, no bloco 86.229.013.795, onde o esperado pela escada é de cerca de
 0,00026 bloco por corrida de 300 bilhões, ou seja, um em cerca de 3.846
-corridas. Terceiro, o deserto máximo do terminal 7, 107 primos consecutivos
+corridas. Na soma, candidatos de tamanho 45 ou mais foram 522.536 observados contra 502.146 esperados pela projeção maior, furo de 4,06%: a taxa de blocos grandes cresce com a escala, e é essa deriva que explica a soma acima do projetado. Terceiro, o deserto máximo do terminal 7, 107 primos consecutivos
 sem terminal 7, é o mesmo evento visto do outro lado: o bloco de 103 que
 fecha com 7, mais o rabo de 5 primos sem 7 no fim do bloco anterior.
 
@@ -158,21 +158,28 @@ checkpoint retomável e validação por perna, declarado desde o contrato.
 
 ## 4. A cauda medida
 
-Contagem provisória por tamanho, bloco 1 ao checkpoint de 176,3 bilhões
-(soma de todos os tamanhos bate exata com o checkpoint):
+Contagem final por tamanho, bloco 1 aos 300.000.000.000 blocos exatos
+(soma de todos os tamanhos bate exata com o fechamento):
 
-- 40: 472.712 · 45: 85.526 · 50: 15.324 · 55: 2.747 · 60: 508 ·
-  65: 103 · 70: 14 · 75: 3 · 77: 1 · 78: 1 · 79: 1 · 80: 0 · 81: 1 ·
-  82–102: 0 · 103: 1. (Tabela completa de 40 a 103 no arquivo de projeção
-  congelada que acompanha o estudo.)
+- 40: 829.592 · 41: 589.200 · 42: 419.820 · 43: 298.073 · 44: 212.183 ·
+  45: 151.415 · 46: 106.902 · 47: 76.760 · 48: 54.345 · 49: 38.721 ·
+  50: 27.290 · 51: 19.602 · 52: 13.686 · 53: 9.877 · 54: 6.889 ·
+  55: 4.948 · 56: 3.551 · 57: 2.502 · 58: 1.781 · 59: 1.221 ·
+  60: 906 · 61: 633 · 62: 462 · 63: 311 · 64: 192 · 65: 169 ·
+  66: 117 · 67: 65 · 68: 54 · 69: 39 · 70: 26 · 71: 22 · 72: 20 ·
+  73: 7 · 74: 6 · 75: 4 · 76: 3 · 77: 3 · 78: 2 · 79: 1 · 80: 0 ·
+  81: 3 · 82–102: 0 · 103: 1.
 
-Razões entre tamanhos vizinhos: 45→46 = 0,705; 50→51 = 0,717; 55→56 =
-0,715; 60→61 = 0,697. Ajuste log-linear de 40 a 70: r = 0,7074. Ajustes
-desde 45 e desde 50 dão 0,7065 e 0,7053; a projeção quase não se move.
+Razões entre tamanhos vizinhos medidas no checkpoint provisório de
+176,3 bilhões de blocos, onde a projeção foi congelada: 45→46 = 0,705;
+50→51 = 0,717; 55→56 = 0,715; 60→61 = 0,697. Ajuste log-linear de 40 a
+70: r = 0,7074. Ajustes desde 45 e desde 50 dão 0,7065 e 0,7053; a
+projeção quase não se move.
 
-Frequência absoluta: bloco de 70 ou mais, 59 em 176,3 bilhões, um a cada
-cerca de 3 bilhões de blocos. Bloco grande parece comum porque a escada
-desce sem degrau quebrado até o 79; em frequência, é raro.
+Frequência absoluta final: bloco de 70 ou mais, 98 em
+300.000.000.000 blocos, um a cada cerca de 3,06 bilhões de blocos. Bloco
+grande parece comum porque a escada desce sem degrau quebrado até o 79;
+em frequência, é raro.
 
 ## 5. Projeção congelada e o buraco
 
@@ -221,31 +228,38 @@ seguindo a fechar uma fração muito acima de 25% dos blocos gigantes.
 
 ## 6. Quem fecha bloco grande
 
+Fechamento final por terminal, nos 300.000.000.000 blocos: T1 fechou
+75.054.267.674 blocos (25,018%), T3 74.946.242.926 (24,982%), T7
+74.968.049.213 (24,989%) e T9 75.031.440.187 (25,010%).
+
 Fração de fechamento por terminal, por faixa de tamanho, candidatos
-salvos até o checkpoint de 193,31 bilhões:
+finais de tamanho 45 ou mais (contagens 1/3/7/9 e percentuais):
 
-- 45–49 (266.930 blocos): 1/3/7/9 = 25,1% / 24,9% / 25,0% / 25,0%
-- 50–54 (47.996): 25,5 / 24,7 / 24,9 / 24,8
-- 55–59 (8.719): 25,7 / 24,8 / 24,3 / 25,2
-- 60–64 (1.532): 24,3 / 26,2 / 25,0 / 24,5
-- 65–69 (285): 26,3 / 23,2 / 23,5 / 27,0
-- 70–103 (64): 18,8 / 21,9 / 35,9 / 23,4
+- 45–49 (428.143 blocos): 107.160 / 106.609 / 106.915 / 107.459 =
+  25,0% / 24,9% / 25,0% / 25,1%
+- 50–54 (77.344): 19.634 / 19.286 / 19.409 / 19.015 =
+  25,4 / 24,9 / 25,1 / 24,6
+- 55–59 (14.003): 3.534 / 3.510 / 3.445 / 3.514 =
+  25,2 / 25,1 / 24,6 / 25,1
+- 60–64 (2.504): 614 / 640 / 623 / 627 = 24,5 / 25,6 / 24,9 / 25,0
+- 65–69 (444): 117 / 101 / 122 / 104 = 26,4 / 22,7 / 27,5 / 23,4
+- 70–103 (98): 20 / 22 / 29 / 27 = 20,4 / 22,4 / 29,6 / 27,6
 
-Até o tamanho 69, fechar é sorteio justo entre os quatro terminais. De 70
-para cima, o 7 fecha 23 dos 64, contra 16 do sorteio justo: desvio de
-cerca de 2 desvios-padrão, sugestivo e não conclusivo com 64 casos.
-Hipótese registrada: se o deserto do 7 é o mais fundo, bloco gigante tende
-a ser bloco esperando o 7. O que a derruba: no fechamento, a faixa 70 ou
-mais voltar a perto de 25% por terminal. Declaração de honestidade: o
-corte em 70 ou mais é exploratório, escolhido depois de ver os dados, não
-pré-registrado; com 64 casos e quatro terminais olhados, um desvio de 2
-desvios-padrão é mais fraco do que parece isolado. A hipótese vale pelo
-teste no fechamento, não pela força atual do desvio.
+Até o tamanho 69, fechar é sorteio justo entre os quatro terminais. Na
+faixa provisória de 70 para cima, até o checkpoint de 193,31 bilhões de
+blocos, o 7 fechava 23 dos 64 (35,9%), contra 16 do sorteio justo, e a
+hipótese registrada era: se o deserto do 7 é o mais fundo, bloco gigante
+tende a ser bloco esperando o 7. Teste no fechamento: nos
+300.000.000.000 blocos, o 7 fecha 29 dos 98 blocos de 70 ou mais
+(29,6%), abaixo dos 35,9% provisórios e mais perto dos 25% do sorteio
+justo. A hipótese ficou enfraquecida e não confirmada no fechamento.
+Declaração de honestidade: o corte em 70 ou mais é exploratório,
+escolhido depois de ver os dados, não pré-registrado; com 98 casos e
+quatro terminais olhados, o desvio final é fraco.
 
-Casas vazias na tabela tamanho × terminal que fecha (73 sem fechamento 1;
-74 sem 3; 75 sem 1 nem 3; 77 sem 7 nem 9) são, por ora, zeros de contagem
-pequena. O estudo compara cada casa com o esperado da escada: casa vazia
-onde o esperado é 0,2 não diz nada; onde o esperado é 5, diz.
+Casas vazias na tabela tamanho × terminal que fecha são zeros de
+contagem pequena. O estudo compara cada casa com o esperado da escada:
+casa vazia onde o esperado é 0,2 não diz nada; onde o esperado é 5, diz.
 
 ## 7. Desertos: o mesmo evento do outro lado
 
@@ -353,8 +367,11 @@ pendente de auditoria e aprovação expressa do autor.
 
 Análise trazida por Joel de outra IA, conferida nos arquivos completos de
 candidatos desta corrida (varredura única, mesmo contrato, sem troca de
-fonte). Candidatos de tamanho 50 ou maior: 80.106 até o checkpoint de
-2026-12-30, P90 = 56, P99 = 63. Taxa por bilhão de ordinais, pelo ordinal
+fonte). Candidatos de tamanho 50 ou maior: 80.106 na contagem provisória da
+análise de incidência, até ordinal de fechamento de cerca de
+1,944 trilhão (checkpoint então; não é a contagem final), P90 = 56,
+P99 = 63. No fechamento dos 300.000.000.000 blocos, candidatos de
+tamanho 50 ou maior somam 94.393 pela tabela final de tamanhos. Taxa por bilhão de ordinais, pelo ordinal
 de fechamento do bloco: 0–0,5 trilhão = 36,26; 0,5–1 trilhão = 40,42;
 1–1,5 trilhão = 42,02; 1,5–1,944 trilhão = 43,48. A incidência de blocos
 grandes sobe cerca de 20% ao longo da corrida enquanto a severidade da
