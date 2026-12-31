@@ -2,6 +2,40 @@
 
 **Autor da corrida: Joel Petrica Junior**
 
+## Mapa do repositório — comece aqui
+
+Duas corridas separadas, primo a primo, por dígito terminal {1, 3, 7, 9}. Não precisa ler uma para achar a outra:
+
+### 1. Corrida em Blocos — 300 bilhões de blocos
+
+Bloco fecha quando os quatro terminais já apareceram; liderança fotografada só no fechamento. Recorde **103** (bloco 86.229.013.795), pódio **103, 81, 81, 81**.
+
+- [Índice completo dos blocos 0–300B](blocos/INDICE-BLOCOS-300B.md) — 31 pernas com empates de fechamento, candidatos 45–103, desertos e manifestos, arquivo a arquivo no Drive
+- [Estudo dos blocos 300B](blocos/ESTUDO-BLOCOS-300B.md)
+- [README dos blocos](blocos/README.md) — método, top de candidatos e verificações
+
+### 2. Corrida Original mod 10 — 3 trilhões de ordinais
+
+Contadores T1/T3/T7/T9 primo a primo até o 3.000.000.000.000º primo. **291 triplos, 899 duplo-duplos, 0 quádruplos.**
+
+- [Corrida original mod 10 — 0 a 3T ordinais](original/CORRIDA-ORIGINAL-MOD10-0-3T.md) — fechamento e empates acumulados
+- [Índice de auditoria original 0–3T](original/INDICE-AUDITORIA-ORIGINAL-0-3T.md) — 30 pernas com ledger linha por evento e manifesto no Drive
+
+### 3. Estudos da cauda e do hazard (blocos)
+
+- [Derivação da cauda](blocos/ESTUDO-DERIVACAO-CAUDA.md) — modelo de vizinhos prevê 0,734 contra 0,707 medido: refutado
+- [Correlação longa](blocos/ESTUDO-CORRELACAO-LONGA.md) — memória do jejum, hazard perto de 0,292
+- [Hazard do jejum: reexecução bruta](blocos/HAZARD-JEJUM-REEXECUCAO-BRUTA.md)
+- [Fechamento do limite do hazard](blocos/FECHAMENTO-LIMITE-HAZARD.md)
+- [Ponte da cauda por inclusão-exclusão](blocos/PONTE-CAUDA-INCLUSAO-EXCLUSAO.md)
+- [Teste do mecanismo simétrico](blocos/TESTE-MECANISMO-SIMETRICO.md)
+- [Histograma dos jejuns](blocos/HISTOGRAMA-JEJUNS.md) · [CSV](blocos/HISTOGRAMA-JEJUNS.csv)
+- [Autópsia do bloco 103](blocos/AUTOPSIA-BLOCO-103.md) · [Análise mod 210 da cauda](blocos/ANALISE-MOD210-CAUDA.md)
+
+Os ledgers gigantes (empates e candidatos linha a linha) ficam no Drive, apontados pelos índices acima arquivo a arquivo, com bytes, linhas e SHA-256.
+
+---
+
 *English abstract: [ABSTRACT-EN.md](ABSTRACT-EN.md) · How to cite: [CITATION.cff](CITATION.cff)*
 
 Contagem exata, primo a primo, dos primos por dígito terminal (módulo 10), até **3 trilhões de ordinais** — isto é, até o 3.000.000.000.000º primo. Sem amostragem, sem pular primo. Relatório geral final: [dados/RELATORIO-GERAL-3000b.md](dados/RELATORIO-GERAL-3000b.md). O gráfico abaixo é o marco anterior, 0 a 2,2 trilhões de ordinais.
